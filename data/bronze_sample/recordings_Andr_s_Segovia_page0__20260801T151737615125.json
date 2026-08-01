@@ -1,0 +1,2172 @@
+{
+  "recording-count": 2072,
+  "recordings": [
+    {
+      "relations": [],
+      "title": "9 Violin Partita No. 2 in D minor, BWV 1004: Chaconne",
+      "length": 838000,
+      "first-release-date": "2007",
+      "video": false,
+      "id": "00411311-97ae-4364-b853-5dadd684dffe",
+      "disambiguation": ""
+    },
+    {
+      "title": "A Platero en el cielo de moguer",
+      "relations": [],
+      "length": 249173,
+      "id": "01124b7c-c437-44a5-b5b2-8bbf6235abfb",
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "relations": [
+        {
+          "work": {
+            "disambiguation": "",
+            "id": "d6aad83d-5797-3fc0-a77f-e469cbf63679",
+            "attributes": [],
+            "iswcs": [],
+            "type-id": null,
+            "type": null,
+            "languages": [],
+            "language": null,
+            "title": "Cinco prelúdios, W419, nº 1: Andante espressivo"
+          },
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "performance",
+          "begin": null,
+          "end": null,
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "direction": "forward",
+          "target-type": "work"
+        }
+      ],
+      "title": "5 Preludes: No. 1 in E Minor",
+      "id": "0c642ab1-8017-4c7c-a4af-50b3b0201952",
+      "video": false,
+      "disambiguation": "",
+      "first-release-date": "2006-03-03",
+      "length": 279000
+    },
+    {
+      "video": false,
+      "id": "0cd14838-7566-459d-8267-9eeb7d045ac2",
+      "disambiguation": "",
+      "length": 171186,
+      "first-release-date": "2004-09",
+      "relations": [
+        {
+          "type": "performance",
+          "ended": false,
+          "work": {
+            "language": "zxx",
+            "title": "Suite in G minor, HWV 453: III. Menuet I",
+            "languages": [
+              "zxx"
+            ],
+            "type": null,
+            "type-id": null,
+            "iswcs": [],
+            "attributes": [],
+            "id": "b8d89196-b2d3-4d2c-b57a-58a0d9105d7d",
+            "disambiguation": ""
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "end": null,
+          "target-type": "work",
+          "direction": "forward",
+          "attribute-values": {},
+          "begin": null
+        },
+        {
+          "type": "performance",
+          "ended": false,
+          "work": {
+            "id": "c7c4792d-c6c8-4451-9895-22d0bd54297e",
+            "disambiguation": "",
+            "attributes": [],
+            "iswcs": [],
+            "type-id": null,
+            "language": "zxx",
+            "title": "Suite in G minor, HWV 453: IV. Menuet II",
+            "type": null,
+            "languages": [
+              "zxx"
+            ]
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "end": null,
+          "target-type": "work",
+          "direction": "forward",
+          "attribute-values": {},
+          "begin": null
+        }
+      ],
+      "title": "Allegretto grazioso (Menuet I and II from: Suite in G minor, HWV 453)"
+    },
+    {
+      "relations": [
+        {
+          "attribute-values": {},
+          "direction": "forward",
+          "target-type": "work",
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {},
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "performance",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "work": {
+            "id": "f9a519eb-429a-3741-9fc1-568bc294b872",
+            "disambiguation": "",
+            "attributes": [],
+            "iswcs": [],
+            "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+            "language": null,
+            "title": "12 estudos, W235, nº 1: Allegro non troppo - arpejos",
+            "type": "Étude",
+            "languages": []
+          }
+        }
+      ],
+      "title": "12 Études: No. 1 in E minor",
+      "length": 116600,
+      "id": "0d7f56ea-5847-4372-970d-347dbde2e35c",
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "relations": [
+        {
+          "begin": null,
+          "end": null,
+          "attribute-ids": {
+            "instrumental": "c031ed4f-c9bb-4394-8cf5-e8ce4db512ae",
+            "cover": "1e8536bd-6eda-3822-8e78-1c0f4d3d2113"
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "target-type": "work",
+          "direction": "forward",
+          "attribute-values": {},
+          "work": {
+            "disambiguation": "",
+            "id": "ea8483bc-7563-399c-9f0c-55eefbe9666d",
+            "iswcs": [],
+            "attributes": [],
+            "type-id": null,
+            "languages": [
+              "zxx"
+            ],
+            "type": null,
+            "title": "Album für die Jugend, op. 68: XXVI. (Moderato e espressivo)",
+            "language": "zxx"
+          },
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [
+            "cover",
+            "instrumental"
+          ],
+          "type": "performance",
+          "ended": false
+        }
+      ],
+      "title": "Album de la Juventud, Op. 68 : Nº 26 Sin Título",
+      "disambiguation": "",
+      "id": "0f30495a-85e5-4661-a262-676b2124e5dd",
+      "video": false,
+      "length": 194627,
+      "first-release-date": "1978-11-25"
+    },
+    {
+      "relations": [],
+      "title": "10 Cello Suite No. 3 in C major, BWV 1009: Bourrée I & II",
+      "first-release-date": "2007",
+      "length": 223000,
+      "id": "145ed89e-4cd8-46b8-b154-d06489ec5469",
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "video": false,
+      "id": "16ecbd02-6544-462b-a574-4846bf4223b6",
+      "disambiguation": "",
+      "length": 93826,
+      "first-release-date": "1996",
+      "title": "Albada",
+      "relations": [
+        {
+          "work": {
+            "type-id": null,
+            "type": null,
+            "languages": [],
+            "language": null,
+            "title": "Albada",
+            "disambiguation": "",
+            "id": "2156d6f7-1c05-33eb-8f45-70dc184c81a5",
+            "attributes": [],
+            "iswcs": []
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "performance",
+          "ended": false,
+          "begin": null,
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "work",
+          "attribute-values": {},
+          "direction": "forward"
+        }
+      ]
+    },
+    {
+      "first-release-date": "2009-05-26",
+      "length": 228000,
+      "video": false,
+      "id": "1d823831-54ba-4df6-9d7a-c3b8c526046b",
+      "disambiguation": "",
+      "title": "12 Etudes for Guitar - Etude No.7 in E major (Très animé - Moins)",
+      "relations": [
+        {
+          "target-type": "work",
+          "direction": "forward",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "end": null,
+          "begin": null,
+          "type": "performance",
+          "ended": false,
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "work": {
+            "id": "1faafd91-deaa-31d1-902e-d25d8fd370bc",
+            "disambiguation": "",
+            "attributes": [],
+            "iswcs": [],
+            "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+            "language": null,
+            "title": "12 estudos, W235, nº 7: Très animé",
+            "type": "Étude",
+            "languages": []
+          }
+        }
+      ]
+    },
+    {
+      "relations": [],
+      "title": "»serenata Española«",
+      "length": 219000,
+      "first-release-date": "2011",
+      "disambiguation": "",
+      "video": false,
+      "id": "1db3484e-26d2-4f03-b053-ed1f065eb798"
+    },
+    {
+      "relations": [],
+      "title": "A New Irish Tune",
+      "id": "1ef71d0f-e00f-43b0-9934-ec9e266e67d5",
+      "video": false,
+      "disambiguation": "",
+      "length": 39386,
+      "first-release-date": "2011"
+    },
+    {
+      "title": "»leyenda«",
+      "relations": [],
+      "first-release-date": "2011",
+      "length": 383000,
+      "disambiguation": "",
+      "id": "1fbf6907-64d6-4b02-b2b7-869dc4100462",
+      "video": false
+    },
+    {
+      "relations": [
+        {
+          "ended": false,
+          "type": "performance",
+          "work": {
+            "languages": [
+              "zxx"
+            ],
+            "type": null,
+            "language": "zxx",
+            "title": "12 danzas españolas, op. 37, nº 10: Danza triste",
+            "type-id": null,
+            "iswcs": [],
+            "attributes": [],
+            "disambiguation": "catch-all for arrangements",
+            "id": "f388130e-436b-4241-bec0-6e7ae89b572d"
+          },
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "direction": "forward",
+          "target-type": "work",
+          "begin": null
+        }
+      ],
+      "title": "12 danzas españolas, op. 37: No. 10",
+      "first-release-date": "2002",
+      "length": 254000,
+      "video": false,
+      "id": "234a2592-cf0f-4033-a52c-63224126da3d",
+      "disambiguation": ""
+    },
+    {
+      "title": "Album de la Juventud, Op. 68 : Nº 2 Marcha Militar",
+      "relations": [
+        {
+          "begin": null,
+          "target-type": "work",
+          "attribute-values": {},
+          "direction": "forward",
+          "end": null,
+          "attribute-ids": {
+            "instrumental": "c031ed4f-c9bb-4394-8cf5-e8ce4db512ae",
+            "cover": "1e8536bd-6eda-3822-8e78-1c0f4d3d2113"
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [
+            "cover",
+            "instrumental"
+          ],
+          "work": {
+            "disambiguation": "",
+            "id": "1e49d3ab-63d1-3413-8bdd-da08ade6ae0a",
+            "attributes": [],
+            "iswcs": [],
+            "type-id": null,
+            "type": null,
+            "languages": [
+              "zxx"
+            ],
+            "language": "zxx",
+            "title": "Album für die Jugend, op. 68: II. Soldatenmarsch"
+          },
+          "type": "performance",
+          "ended": false
+        }
+      ],
+      "first-release-date": "1978-11-25",
+      "length": 52867,
+      "disambiguation": "",
+      "id": "253563be-2d0b-47fb-8289-7f2509744211",
+      "video": false
+    },
+    {
+      "length": 38040,
+      "first-release-date": "1994-09-27",
+      "disambiguation": "",
+      "video": false,
+      "id": "28072f59-15aa-40cf-8e88-81a27f69ab79",
+      "title": "24 Preludios - No.9 in E major",
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "work": {
+            "languages": [],
+            "type": null,
+            "language": null,
+            "title": "Twenty-Four Preludes: No. 9 in E major",
+            "type-id": null,
+            "iswcs": [],
+            "attributes": [],
+            "disambiguation": "",
+            "id": "034cbde9-0adf-4855-bd08-a620bf8af20e"
+          },
+          "type": "performance",
+          "ended": false,
+          "begin": null,
+          "target-type": "work",
+          "direction": "forward",
+          "attribute-values": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {},
+          "end": null
+        }
+      ]
+    },
+    {
+      "length": 41000,
+      "first-release-date": "2012-07-06",
+      "video": false,
+      "id": "289d6868-d4a5-45c5-aaab-469482a41617",
+      "disambiguation": "",
+      "title": "A New Irish Tune (Instrumental)",
+      "relations": []
+    },
+    {
+      "length": 178000,
+      "first-release-date": "2007",
+      "disambiguation": "",
+      "id": "29958671-a560-4259-ab6f-e52049415b7c",
+      "video": false,
+      "title": "8 Suite in E major, BWV 1006a: Gavotte En Rondeau",
+      "relations": []
+    },
+    {
+      "first-release-date": "2007-01-08",
+      "length": 151186,
+      "disambiguation": "",
+      "id": "2a242d8f-c81e-4a09-a1dd-5511941c70df",
+      "video": false,
+      "title": "A New Irish Tune",
+      "relations": [
+        {
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "work",
+          "attribute-values": {},
+          "direction": "forward",
+          "begin": null,
+          "type": "performance",
+          "ended": false,
+          "work": {
+            "iswcs": [],
+            "attributes": [],
+            "disambiguation": "",
+            "id": "6a1e15e9-916e-3432-a32d-fe12efc1a968",
+            "languages": [],
+            "type": null,
+            "title": "A new Irish tune, Z. 646",
+            "language": null,
+            "type-id": null
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ]
+    },
+    {
+      "title": "12 Études: No. 7 in C sharp minor",
+      "relations": [
+        {
+          "attribute-values": {},
+          "direction": "forward",
+          "target-type": "work",
+          "end": null,
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {},
+          "begin": null,
+          "ended": false,
+          "type": "performance",
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "work": {
+            "disambiguation": "",
+            "id": "1faafd91-deaa-31d1-902e-d25d8fd370bc",
+            "iswcs": [],
+            "attributes": [],
+            "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+            "languages": [],
+            "type": "Étude",
+            "language": null,
+            "title": "12 estudos, W235, nº 7: Très animé"
+          }
+        }
+      ],
+      "disambiguation": "",
+      "video": false,
+      "id": "2a4a984a-bfac-4d9c-8843-513fc0fc3be8",
+      "length": 163066
+    },
+    {
+      "first-release-date": "2004-04-02",
+      "length": 85173,
+      "video": false,
+      "id": "3106eb26-abfd-4636-b1b7-1aba9544599c",
+      "disambiguation": "",
+      "title": "Albada",
+      "relations": [
+        {
+          "begin": null,
+          "attribute-values": {},
+          "direction": "forward",
+          "target-type": "work",
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "work": {
+            "language": null,
+            "title": "Albada",
+            "languages": [],
+            "type": null,
+            "type-id": null,
+            "iswcs": [],
+            "attributes": [],
+            "id": "2156d6f7-1c05-33eb-8f45-70dc184c81a5",
+            "disambiguation": ""
+          },
+          "ended": false,
+          "type": "performance"
+        }
+      ]
+    },
+    {
+      "title": "12 Etudes for Guitar, A. 235 - Etude no. 8 in C-sharp minor (Modéré)",
+      "relations": [
+        {
+          "work": {
+            "iswcs": [],
+            "attributes": [],
+            "id": "93143806-2e7e-3652-9d21-af59bb8857e3",
+            "disambiguation": "",
+            "language": null,
+            "title": "12 estudos, W235, nº 8: Modéré - Lent",
+            "languages": [],
+            "type": "Étude",
+            "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b"
+          },
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "performance",
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-values": {},
+          "direction": "forward",
+          "target-type": "work"
+        }
+      ],
+      "first-release-date": "2004-09",
+      "length": 192000,
+      "disambiguation": "",
+      "id": "31b4498f-e597-46f3-96a3-c5dbdf5b39ac",
+      "video": false
+    },
+    {
+      "first-release-date": "1968",
+      "length": 90000,
+      "video": false,
+      "id": "329a4655-b6d3-42bd-8ab7-3548b7f81303",
+      "disambiguation": "",
+      "relations": [],
+      "title": "Albada"
+    },
+    {
+      "relations": [],
+      "title": "5 Violin Sonata No. 1 in G minor, BWV 1001: Sicilienne",
+      "length": 202000,
+      "first-release-date": "2007",
+      "id": "34d5eea0-7450-4d49-ba07-99f7e29a7b03",
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "relations": [],
+      "title": "6 Suite in E minor, BWV 996: Bourrée",
+      "first-release-date": "2007",
+      "length": 93000,
+      "video": false,
+      "id": "35fbd6b9-9968-46fe-bf5a-e5f41e3a3478",
+      "disambiguation": ""
+    },
+    {
+      "title": "Albada",
+      "relations": [],
+      "disambiguation": "",
+      "id": "38b00f4b-c14f-4d48-b516-fa5045074aec",
+      "video": false,
+      "first-release-date": "2006",
+      "length": 85706
+    },
+    {
+      "relations": [],
+      "title": "Alba",
+      "first-release-date": "2008-04",
+      "length": 274133,
+      "video": false,
+      "id": "40ab4dee-3ca7-45a5-b47e-d6c099a77aa1",
+      "disambiguation": ""
+    },
+    {
+      "title": "»danza Mora«",
+      "relations": [],
+      "id": "42253929-ed62-4955-922a-523b14093714",
+      "video": false,
+      "disambiguation": "",
+      "length": 93000,
+      "first-release-date": "2011"
+    },
+    {
+      "disambiguation": "",
+      "video": false,
+      "id": "46510029-1ea0-4999-9bdc-5378ea7f10e5",
+      "length": 174000,
+      "first-release-date": "2006-03",
+      "relations": [],
+      "title": "A New Irish Tune; Minuet; Jig / Galliard"
+    },
+    {
+      "id": "4afbf3fc-2092-4afa-9edd-668e1119fc4e",
+      "video": false,
+      "disambiguation": "",
+      "first-release-date": "1954",
+      "length": 90000,
+      "relations": [
+        {
+          "ended": false,
+          "type": "performance",
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "work": {
+            "type-id": null,
+            "type": null,
+            "languages": [],
+            "language": null,
+            "title": "Tres canciones populares mexicanas, nº 3: La Valentina (Allegro)",
+            "disambiguation": "",
+            "id": "c5791a5b-bfd7-3f7f-a041-ab94424239da",
+            "attributes": [],
+            "iswcs": []
+          },
+          "direction": "forward",
+          "attribute-values": {},
+          "target-type": "work",
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "end": null,
+          "begin": null
+        }
+      ],
+      "title": "3 Canciones Populares Mexicanas - No.3 in E"
+    },
+    {
+      "relations": [],
+      "title": "Allegretto (Sonatina In A)",
+      "id": "4f5c551a-6b36-49e4-b9ab-ebda900ee7eb",
+      "video": false,
+      "disambiguation": "",
+      "length": 212306,
+      "first-release-date": "2008"
+    },
+    {
+      "relations": [
+        {
+          "work": {
+            "type-id": null,
+            "type": null,
+            "languages": [
+              "zxx"
+            ],
+            "language": "zxx",
+            "title": "Album für die Jugend, op. 68: VI. Armes Waisenkind",
+            "disambiguation": "",
+            "id": "988ee6f7-6ddf-3c33-9e65-792c1cefbaf5",
+            "attributes": [],
+            "iswcs": []
+          },
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [
+            "cover",
+            "instrumental"
+          ],
+          "type": "performance",
+          "ended": false,
+          "begin": null,
+          "end": null,
+          "attribute-ids": {
+            "cover": "1e8536bd-6eda-3822-8e78-1c0f4d3d2113",
+            "instrumental": "c031ed4f-c9bb-4394-8cf5-e8ce4db512ae"
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "target-type": "work",
+          "attribute-values": {},
+          "direction": "forward"
+        }
+      ],
+      "title": "Album de la Juventud, Op. 68 : Nº 6 Pobre Huérfano",
+      "length": 93653,
+      "first-release-date": "1978-11-25",
+      "id": "51383531-28fa-4233-a6d8-937d09213a21",
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "relations": [
+        {
+          "direction": "forward",
+          "attribute-values": {},
+          "target-type": "work",
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {
+            "cover": "1e8536bd-6eda-3822-8e78-1c0f4d3d2113",
+            "instrumental": "c031ed4f-c9bb-4394-8cf5-e8ce4db512ae"
+          },
+          "end": null,
+          "begin": null,
+          "ended": false,
+          "type": "performance",
+          "target-credit": "",
+          "attributes": [
+            "cover",
+            "instrumental"
+          ],
+          "source-credit": "",
+          "work": {
+            "title": "Kinderszenen, op. 15: No. 7. Träumerei",
+            "language": "zxx",
+            "languages": [
+              "zxx"
+            ],
+            "type": null,
+            "type-id": null,
+            "iswcs": [],
+            "attributes": [],
+            "id": "437982b9-be3c-3b17-a102-f34cc46504aa",
+            "disambiguation": "original for piano"
+          }
+        }
+      ],
+      "title": "Album de la Juventud, Op. 68 : Ensueño (De Las Escenas Infantiles)",
+      "video": false,
+      "id": "520807df-6b4a-4a6d-964b-32094d9d42d7",
+      "disambiguation": "",
+      "first-release-date": "1978-11-25",
+      "length": 189893
+    },
+    {
+      "relations": [],
+      "title": "14 Minuet I (Andantino) & II (Grazioso)",
+      "id": "5723a0d2-47f6-4c9e-977d-828ecc045dbd",
+      "video": false,
+      "disambiguation": "",
+      "first-release-date": "2007",
+      "length": 173000
+    },
+    {
+      "title": "15 Gavotte in G major, HWV 491",
+      "relations": [],
+      "length": 85000,
+      "first-release-date": "2007",
+      "disambiguation": "",
+      "video": false,
+      "id": "5928ec2c-c02d-4f6a-a9cb-eb7e782ed107"
+    },
+    {
+      "relations": [
+        {
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {
+            "cover": "1e8536bd-6eda-3822-8e78-1c0f4d3d2113",
+            "instrumental": "c031ed4f-c9bb-4394-8cf5-e8ce4db512ae"
+          },
+          "end": null,
+          "target-type": "work",
+          "direction": "forward",
+          "attribute-values": {},
+          "begin": null,
+          "type": "performance",
+          "ended": false,
+          "work": {
+            "type-id": null,
+            "title": "Album für die Jugend, op. 68: X. Fröhlicher Landmann",
+            "language": "zxx",
+            "type": null,
+            "languages": [
+              "zxx"
+            ],
+            "id": "f2d19525-5067-350b-8476-2e8718786ded",
+            "disambiguation": "",
+            "attributes": [],
+            "iswcs": []
+          },
+          "target-credit": "",
+          "attributes": [
+            "cover",
+            "instrumental"
+          ],
+          "source-credit": ""
+        }
+      ],
+      "title": "Album de la Juventud, Op. 68 : Nº 10 El Campesino Alegre",
+      "length": 67200,
+      "first-release-date": "1978-11-25",
+      "disambiguation": "",
+      "video": false,
+      "id": "59917a94-f357-46f1-b298-7e481177dae9"
+    },
+    {
+      "length": 123426,
+      "first-release-date": "2004-09",
+      "disambiguation": "",
+      "video": false,
+      "id": "612cb518-c920-4334-8de5-c475bcbb8192",
+      "title": "Alla Polacca",
+      "relations": [
+        {
+          "work": {
+            "language": "zxx",
+            "title": "Suite in modo polonico: VII. Alla polaca",
+            "languages": [
+              "zxx"
+            ],
+            "type": null,
+            "type-id": null,
+            "iswcs": [],
+            "attributes": [],
+            "id": "d66592c3-1a4a-4c4b-ba3e-8c52f18ec387",
+            "disambiguation": ""
+          },
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "performance",
+          "begin": null,
+          "end": null,
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {},
+          "attribute-values": {},
+          "direction": "forward",
+          "target-type": "work"
+        }
+      ]
+    },
+    {
+      "relations": [],
+      "title": "6 Divertimenti, op. 2, no. 3 Andantino",
+      "video": false,
+      "id": "65d6cb49-3c53-438a-8bf4-e26f56540652",
+      "disambiguation": "",
+      "first-release-date": "1998",
+      "length": 180000
+    },
+    {
+      "relations": [],
+      "title": "6 Preludes",
+      "first-release-date": "2004-04-30",
+      "length": 435000,
+      "id": "673ae730-3c5b-4754-affc-e0f565129ede",
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "first-release-date": "2005",
+      "length": 423333,
+      "id": "6882c9eb-79a9-46a3-8c65-507147f85a24",
+      "video": false,
+      "disambiguation": "",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "end": null,
+          "attribute-values": {},
+          "direction": "forward",
+          "target-type": "work",
+          "begin": null,
+          "ended": false,
+          "type": "performance",
+          "work": {
+            "title": "Seis preludios cortos",
+            "language": null,
+            "languages": [],
+            "type": null,
+            "type-id": null,
+            "iswcs": [],
+            "attributes": [],
+            "id": "3561c7cc-e389-3d23-9453-74be771878d5",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "title": "6 Preludes"
+    },
+    {
+      "relations": [],
+      "title": "7 Prelude in C minor, BWV 999",
+      "disambiguation": "",
+      "id": "6a8c96aa-cc7d-4b3b-b608-3de435abe904",
+      "video": false,
+      "length": 80000,
+      "first-release-date": "2007"
+    },
+    {
+      "title": "Alcañiz",
+      "relations": [
+        {
+          "ended": false,
+          "type": "performance",
+          "work": {
+            "disambiguation": "",
+            "id": "3de2b316-b9e3-4568-a536-373f27c4fb80",
+            "iswcs": [],
+            "attributes": [],
+            "type-id": null,
+            "languages": [
+              "zxx"
+            ],
+            "type": null,
+            "title": "Castillos de España: XII. Alcañiz",
+            "language": "zxx"
+          },
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "direction": "forward",
+          "attribute-values": {},
+          "target-type": "work",
+          "begin": null
+        }
+      ],
+      "length": 117693,
+      "first-release-date": "2002-08-13",
+      "disambiguation": "",
+      "video": false,
+      "id": "6b3381df-fc60-42c5-a9ab-f0d5d5c3ef58"
+    },
+    {
+      "relations": [
+        {
+          "begin": null,
+          "attribute-values": {},
+          "direction": "forward",
+          "target-type": "work",
+          "end": null,
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "work": {
+            "languages": [],
+            "type": "Étude",
+            "language": null,
+            "title": "12 estudos, W235, nº 1: Allegro non troppo - arpejos",
+            "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+            "iswcs": [],
+            "attributes": [],
+            "disambiguation": "",
+            "id": "f9a519eb-429a-3741-9fc1-568bc294b872"
+          },
+          "ended": false,
+          "type": "performance"
+        }
+      ],
+      "title": "12 études: No. 1. In E minor",
+      "disambiguation": "",
+      "video": false,
+      "id": "700c52d6-c78e-4daa-9362-6fc5898f6ef1",
+      "length": 115000,
+      "first-release-date": "2002"
+    },
+    {
+      "relations": [
+        {
+          "work": {
+            "attributes": [],
+            "iswcs": [],
+            "id": "c5791a5b-bfd7-3f7f-a041-ab94424239da",
+            "disambiguation": "",
+            "language": null,
+            "title": "Tres canciones populares mexicanas, nº 3: La Valentina (Allegro)",
+            "type": null,
+            "languages": [],
+            "type-id": null
+          },
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "performance",
+          "begin": null,
+          "end": null,
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {},
+          "direction": "forward",
+          "attribute-values": {},
+          "target-type": "work"
+        }
+      ],
+      "title": "3 Canciones populares Mexicanas: Canción no. 3 in E",
+      "length": 98000,
+      "first-release-date": "2006-03-03",
+      "disambiguation": "",
+      "video": false,
+      "id": "77d6f11c-021d-426d-9f90-21133dd7217f"
+    },
+    {
+      "relations": [],
+      "title": "17 Orfeo Ed Euridice: Ballet",
+      "disambiguation": "",
+      "video": false,
+      "id": "7add9168-bf84-44e2-bffd-23942e0c190e",
+      "length": 172000,
+      "first-release-date": "2007"
+    },
+    {
+      "first-release-date": "2011",
+      "length": 283000,
+      "id": "7d44a8b7-9508-4e8e-8b2c-ee7c27773af4",
+      "video": false,
+      "disambiguation": "",
+      "title": "»tonadilla«",
+      "relations": []
+    },
+    {
+      "length": 123000,
+      "first-release-date": "2004-09",
+      "disambiguation": "",
+      "video": false,
+      "id": "81f68bea-b5f8-428a-aad0-81fab4878273",
+      "relations": [
+        {
+          "target-type": "work",
+          "attribute-values": {},
+          "direction": "forward",
+          "end": null,
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {},
+          "begin": null,
+          "type": "performance",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "work": {
+            "languages": [],
+            "type": "Étude",
+            "language": null,
+            "title": "12 estudos, W235, nº 1: Allegro non troppo - arpejos",
+            "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+            "iswcs": [],
+            "attributes": [],
+            "disambiguation": "",
+            "id": "f9a519eb-429a-3741-9fc1-568bc294b872"
+          }
+        }
+      ],
+      "title": "12 Etudes for Guitar, A. 235 - Etude no. 1 in E minor (Allegro non troppo)"
+    },
+    {
+      "first-release-date": "1991",
+      "length": 186000,
+      "disambiguation": "",
+      "id": "8365907a-3384-47cd-8f41-4a5d7641a46e",
+      "video": false,
+      "relations": [],
+      "title": "Allegretto"
+    },
+    {
+      "relations": [],
+      "title": "»canción Mexicana«",
+      "video": false,
+      "id": "89be2cbc-578e-4432-9907-3e9eaa84923b",
+      "disambiguation": "",
+      "length": 89000,
+      "first-release-date": "2011"
+    },
+    {
+      "title": "Adelita (Mazurka)",
+      "relations": [
+        {
+          "begin": null,
+          "direction": "forward",
+          "attribute-values": {},
+          "target-type": "work",
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "work": {
+            "attributes": [],
+            "iswcs": [],
+            "disambiguation": "",
+            "id": "270dab51-f02d-3856-8e5a-d0301a4c12ab",
+            "type": null,
+            "languages": [],
+            "language": null,
+            "title": "Adelita (mazurka)",
+            "type-id": null
+          },
+          "ended": false,
+          "type": "performance"
+        }
+      ],
+      "first-release-date": "2021-03-05",
+      "length": 80000,
+      "video": false,
+      "id": "89da0ce6-4054-46b0-b58d-5746a900e68d",
+      "disambiguation": ""
+    },
+    {
+      "video": false,
+      "id": "89f5e957-89c5-40ef-8424-ae3cd3e3265d",
+      "disambiguation": "",
+      "first-release-date": "1978-11-25",
+      "length": 57987,
+      "relations": [
+        {
+          "end": null,
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {
+            "instrumental": "c031ed4f-c9bb-4394-8cf5-e8ce4db512ae",
+            "cover": "1e8536bd-6eda-3822-8e78-1c0f4d3d2113"
+          },
+          "target-type": "work",
+          "attribute-values": {},
+          "direction": "forward",
+          "begin": null,
+          "type": "performance",
+          "ended": false,
+          "work": {
+            "type": null,
+            "languages": [
+              "zxx"
+            ],
+            "language": "zxx",
+            "title": "Album für die Jugend, op. 68: V. Stückchen",
+            "type-id": null,
+            "attributes": [],
+            "iswcs": [],
+            "disambiguation": "",
+            "id": "e0093979-3ed0-3de1-bc86-d078751eb242"
+          },
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [
+            "cover",
+            "instrumental"
+          ]
+        }
+      ],
+      "title": "Album de la Juventud, Op. 68 : Nº 5 Pequeña Pieza"
+    },
+    {
+      "first-release-date": "2002-10-01",
+      "length": 149800,
+      "video": false,
+      "id": "9173997e-250b-4662-87ed-3572ed7fc2c6",
+      "disambiguation": "",
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "end": null,
+          "target-type": "work",
+          "direction": "forward",
+          "attribute-values": {},
+          "work": {
+            "disambiguation": "",
+            "id": "354eb79f-709f-3a10-a447-7c56125ea3c1",
+            "iswcs": [],
+            "attributes": [],
+            "type-id": null,
+            "languages": [],
+            "type": null,
+            "title": "Marieta (mazurka)",
+            "language": null
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "performance",
+          "ended": false
+        }
+      ],
+      "title": "¡Marieta!, mazurka"
+    },
+    {
+      "title": "Alborada",
+      "relations": [],
+      "disambiguation": "",
+      "id": "924a2c83-da1d-48fd-9eb5-9959bb160763",
+      "video": false,
+      "length": 93000,
+      "first-release-date": "2011"
+    },
+    {
+      "title": "24 Preludios - No.2 in A minor",
+      "relations": [],
+      "first-release-date": "2009-05-26",
+      "length": 77000,
+      "id": "9390b51c-08d5-448e-8bb2-1dd7d4075903",
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "end": null,
+          "direction": "forward",
+          "attribute-values": {},
+          "target-type": "work",
+          "begin": null,
+          "ended": false,
+          "type": "performance",
+          "work": {
+            "language": "zxx",
+            "title": "Air Lentement in G minor, HWV 467",
+            "languages": [
+              "zxx"
+            ],
+            "type": null,
+            "type-id": null,
+            "iswcs": [],
+            "attributes": [],
+            "id": "5057c5d4-4a57-4ee9-8d58-be48317ee61a",
+            "disambiguation": ""
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": ""
+        }
+      ],
+      "title": "Air",
+      "first-release-date": "1988",
+      "length": 170133,
+      "video": false,
+      "id": "96e27fb8-82e6-40dd-90d1-e7672871cc25",
+      "disambiguation": ""
+    },
+    {
+      "first-release-date": "1997-03-01",
+      "length": 227419,
+      "video": false,
+      "id": "9ab0204b-2b44-49cc-9460-063a8c22b99e",
+      "disambiguation": "",
+      "title": "12 Piezas Características, Op. 92: No. 12, Torre Bermeja, Serenata (Arr. For Guitar)",
+      "relations": []
+    },
+    {
+      "title": "Allegretto (Sonatina In A Major)",
+      "relations": [],
+      "length": null,
+      "id": "9bd4bbca-d9f2-459e-a4a2-37124262d4e7",
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "relations": [],
+      "title": "18 Minuet and Trio in D",
+      "first-release-date": "2007",
+      "length": 284000,
+      "disambiguation": "",
+      "id": "a12f6e6f-f29d-4256-866a-9ccf86dc81d2",
+      "video": false
+    },
+    {
+      "length": null,
+      "first-release-date": "1956",
+      "video": false,
+      "id": "a22a56f4-d2f7-4ab0-bcde-d897daa36248",
+      "disambiguation": "",
+      "title": "Adelita (Mazurka)",
+      "relations": []
+    },
+    {
+      "first-release-date": "2001",
+      "length": 199746,
+      "disambiguation": "",
+      "id": "a267d537-d89d-44c1-98bc-25163dae59bf",
+      "video": false,
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "work": {
+            "id": "ef3037c2-a6e2-4282-9d58-2cc5e6896a8d",
+            "disambiguation": "",
+            "attributes": [],
+            "iswcs": [],
+            "type-id": null,
+            "language": "zxx",
+            "title": "Sonatina: I. Allegretto",
+            "type": null,
+            "languages": [
+              "zxx"
+            ]
+          },
+          "ended": false,
+          "type": "performance",
+          "begin": null,
+          "attribute-values": {},
+          "direction": "forward",
+          "target-type": "work",
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "title": "Allegretto (Sonatina in A)"
+    },
+    {
+      "length": 77000,
+      "first-release-date": "2006",
+      "video": false,
+      "id": "a42e2e0e-51cd-4cb2-a331-31c9bf0448ad",
+      "disambiguation": "",
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "direction": "forward",
+          "attribute-values": {},
+          "target-type": "work",
+          "begin": null,
+          "ended": false,
+          "type": "performance",
+          "work": {
+            "languages": [],
+            "type": null,
+            "language": null,
+            "title": "Adelita (mazurka)",
+            "type-id": null,
+            "iswcs": [],
+            "attributes": [],
+            "disambiguation": "",
+            "id": "270dab51-f02d-3856-8e5a-d0301a4c12ab"
+          },
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": ""
+        }
+      ],
+      "title": "Adelita"
+    },
+    {
+      "first-release-date": "2007",
+      "length": 215000,
+      "disambiguation": "",
+      "id": "a57a1ca3-039c-40ba-ab50-e7fb3a48e84a",
+      "video": false,
+      "title": "16 Siciliana in F-sharp minor",
+      "relations": []
+    },
+    {
+      "relations": [],
+      "title": "28 Short Pieces: Moderato",
+      "first-release-date": "2008-06",
+      "length": 182000,
+      "video": false,
+      "id": "a711c8bf-9f64-4e92-91c7-f46b52d63e00",
+      "disambiguation": ""
+    },
+    {
+      "relations": [
+        {
+          "work": {
+            "attributes": [],
+            "iswcs": [],
+            "disambiguation": "",
+            "id": "d6aad83d-5797-3fc0-a77f-e469cbf63679",
+            "type": null,
+            "languages": [],
+            "language": null,
+            "title": "Cinco prelúdios, W419, nº 1: Andante espressivo",
+            "type-id": null
+          },
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "ended": false,
+          "type": "performance",
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-values": {},
+          "direction": "forward",
+          "target-type": "work"
+        }
+      ],
+      "title": "5 Preludes - No. 1 in E minor",
+      "id": "a8d1436e-9f43-4095-b901-12e55313fb6e",
+      "video": false,
+      "disambiguation": "",
+      "first-release-date": "2009-05-26",
+      "length": 261000
+    },
+    {
+      "title": "Adagio Mesto E Allegretto",
+      "relations": [],
+      "first-release-date": "2001",
+      "length": 467000,
+      "disambiguation": "",
+      "video": false,
+      "id": "aa7a44f8-1131-45a6-96b6-5dd45a2e4407"
+    },
+    {
+      "length": 58000,
+      "first-release-date": "2009-05-26",
+      "id": "b0326e42-a43c-482c-a04e-8a79946bea7e",
+      "video": false,
+      "disambiguation": "",
+      "relations": [],
+      "title": "24 Préludes, Op.28 - No. 7 In A Major"
+    },
+    {
+      "title": "Adagio Mesto e Allegretto",
+      "relations": [
+        {
+          "begin": null,
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "direction": "forward",
+          "attribute-values": {},
+          "target-type": "work",
+          "work": {
+            "type-id": null,
+            "language": "zxx",
+            "title": "Adagio mesto e allegretto",
+            "type": null,
+            "languages": [
+              "zxx"
+            ],
+            "id": "a6e7b0fe-0710-490d-97e3-23586205e52e",
+            "disambiguation": "",
+            "attributes": [],
+            "iswcs": []
+          },
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [],
+          "ended": false,
+          "type": "performance"
+        }
+      ],
+      "id": "b08dfb59-d7fe-45f6-be4e-46d701d6b788",
+      "video": false,
+      "disambiguation": "",
+      "length": 464066,
+      "first-release-date": "1993"
+    },
+    {
+      "title": "Allegretto",
+      "relations": [],
+      "disambiguation": "",
+      "id": "b09bdeed-d175-4f61-b016-ebc9987f9b40",
+      "video": false,
+      "length": 215000,
+      "first-release-date": "2011"
+    },
+    {
+      "relations": [],
+      "title": "13 Minuet I (in D major) & II (in D minor)",
+      "length": 147000,
+      "first-release-date": "2007",
+      "disambiguation": "",
+      "id": "b16e5a9e-abdd-46b6-9fbb-69774b49a263",
+      "video": false
+    },
+    {
+      "first-release-date": "2007",
+      "length": 176000,
+      "disambiguation": "",
+      "video": false,
+      "id": "b5ce2667-de62-4f47-97f0-966649eb4d5f",
+      "relations": [],
+      "title": "4 Cello Suite No. 3 in C major, BWV 1009: Courante"
+    },
+    {
+      "title": "Allegretto",
+      "relations": [
+        {
+          "begin": null,
+          "target-type": "work",
+          "attribute-values": {},
+          "direction": "forward",
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {},
+          "end": null,
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "work": {
+            "iswcs": [],
+            "attributes": [],
+            "id": "ef3037c2-a6e2-4282-9d58-2cc5e6896a8d",
+            "disambiguation": "",
+            "language": "zxx",
+            "title": "Sonatina: I. Allegretto",
+            "languages": [
+              "zxx"
+            ],
+            "type": null,
+            "type-id": null
+          },
+          "type": "performance",
+          "ended": false
+        }
+      ],
+      "video": false,
+      "id": "b8841b8a-b842-4f76-bf36-d10d102eb715",
+      "disambiguation": "",
+      "length": 253000,
+      "first-release-date": "1987"
+    },
+    {
+      "length": 271000,
+      "first-release-date": "2002",
+      "video": false,
+      "id": "bb5f5d3f-889d-44b8-b561-0000b772d6fa",
+      "disambiguation": "",
+      "title": "12 danzas españolas, op. 37: No. 5",
+      "relations": [
+        {
+          "target-type": "work",
+          "direction": "forward",
+          "attribute-values": {},
+          "end": null,
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {},
+          "begin": null,
+          "type": "performance",
+          "ended": false,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "work": {
+            "type-id": null,
+            "type": null,
+            "languages": [
+              "zxx"
+            ],
+            "language": "zxx",
+            "title": "12 danzas españolas, op. 37, nº 5: Andaluza (Playera)",
+            "disambiguation": "catch-all for arrangements",
+            "id": "b95e4a12-c42d-459b-98b7-f9890023ee5b",
+            "attributes": [],
+            "iswcs": []
+          }
+        }
+      ]
+    },
+    {
+      "title": "»recuerdos de La Alhambra«",
+      "relations": [],
+      "first-release-date": "2011",
+      "length": 203000,
+      "video": false,
+      "id": "c11ec7e9-b7cf-49f0-9ef5-d2dac0312e7d",
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "id": "c618023c-8072-49cd-b93c-3d9969ddd4c6",
+      "video": false,
+      "first-release-date": "2007",
+      "length": 239000,
+      "title": "12 Suite X1, HMV 437, III: Sarabande With Variations",
+      "relations": []
+    },
+    {
+      "id": "c8947e0e-8c0f-4a05-b3d0-465ae57a0607",
+      "video": false,
+      "disambiguation": "",
+      "first-release-date": "1999",
+      "length": 88779,
+      "relations": [],
+      "title": "Albada"
+    },
+    {
+      "first-release-date": "2009-05-26",
+      "length": 101000,
+      "disambiguation": "",
+      "id": "cbcf1b61-945f-4a13-857a-6eb34c06dbfa",
+      "video": false,
+      "title": "16 Waltzes, Op.39 - No.8 Waltz in B flat major",
+      "relations": []
+    },
+    {
+      "relations": [],
+      "title": "Allegretto in A minor",
+      "id": "cd35a2e9-c07a-41b7-8741-e80893aaca70",
+      "video": false,
+      "disambiguation": "",
+      "length": 113200,
+      "first-release-date": "1995"
+    },
+    {
+      "id": "cdf59d38-68f3-4e0e-8288-7c358daf1898",
+      "video": false,
+      "disambiguation": "",
+      "first-release-date": "2007",
+      "length": 234000,
+      "relations": [],
+      "title": "2 Cello Suite No. 6 in D major, BWV 1012: Gavotte I & II"
+    },
+    {
+      "relations": [],
+      "title": "Adelita (Mazurka)",
+      "first-release-date": "2007-12",
+      "length": 77000,
+      "disambiguation": "",
+      "id": "cec8cde4-67dc-4c82-8f4b-1a13c0f90c2f",
+      "video": false
+    },
+    {
+      "length": 463124,
+      "first-release-date": "1995",
+      "video": false,
+      "id": "cf762fd0-d274-4b8e-8daa-c557afacbaf7",
+      "disambiguation": "",
+      "title": "Adagio mesto e Allegretto",
+      "relations": [
+        {
+          "begin": "1972-10-27",
+          "target-type": "work",
+          "attribute-values": {},
+          "direction": "forward",
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {},
+          "end": "1972-10-27",
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "work": {
+            "languages": [
+              "zxx"
+            ],
+            "type": null,
+            "language": "zxx",
+            "title": "Adagio mesto e allegretto",
+            "type-id": null,
+            "iswcs": [],
+            "attributes": [],
+            "disambiguation": "",
+            "id": "a6e7b0fe-0710-490d-97e3-23586205e52e"
+          },
+          "type": "performance",
+          "ended": true
+        }
+      ]
+    },
+    {
+      "title": "24 Preludios - No.11 in B major",
+      "relations": [],
+      "video": false,
+      "id": "d08c4428-0a97-46e8-a754-910e34f9472f",
+      "disambiguation": "",
+      "length": 55000,
+      "first-release-date": "2009-05-26"
+    },
+    {
+      "length": 75693,
+      "first-release-date": "1994-09-27",
+      "disambiguation": "",
+      "id": "d0e038b3-46dc-4590-9ac8-477c4ccde646",
+      "video": false,
+      "relations": [
+        {
+          "type": "performance",
+          "ended": false,
+          "work": {
+            "attributes": [],
+            "iswcs": [],
+            "disambiguation": "",
+            "id": "4c7789d0-b5f9-40ae-acda-ec071695dfc5",
+            "type": null,
+            "languages": [],
+            "language": null,
+            "title": "Twenty-Four Preludes: No. 8 in F-sharp minor",
+            "type-id": null
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "work",
+          "attribute-values": {},
+          "direction": "forward",
+          "begin": null
+        }
+      ],
+      "title": "24 Preludios - No.8 in F sharp minor"
+    },
+    {
+      "relations": [
+        {
+          "end": null,
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "target-type": "work",
+          "attribute-values": {},
+          "direction": "forward",
+          "begin": null,
+          "type": "performance",
+          "ended": false,
+          "work": {
+            "attributes": [],
+            "iswcs": [],
+            "id": "6ae24f48-dbc3-47c9-bba8-7d3bf341eee5",
+            "disambiguation": "",
+            "language": null,
+            "title": "Platero y yo, op. 190: La primavera",
+            "type": null,
+            "languages": [],
+            "type-id": null
+          },
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": []
+        }
+      ],
+      "title": "3 pieces from \"Platero y yo\", Op. 190: La primavera",
+      "first-release-date": "2006",
+      "length": 123000,
+      "disambiguation": "",
+      "video": false,
+      "id": "d0e4cc03-2fd1-4bf1-be0e-83af43f3272c"
+    },
+    {
+      "video": false,
+      "id": "d0f92094-7a2d-487d-bacb-0beca55c873e",
+      "disambiguation": "",
+      "length": 429000,
+      "first-release-date": "2006",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "end": null,
+          "target-type": "work",
+          "attribute-values": {},
+          "direction": "forward",
+          "begin": null,
+          "type": "performance",
+          "ended": false,
+          "work": {
+            "type": null,
+            "languages": [],
+            "language": null,
+            "title": "Seis preludios cortos",
+            "type-id": null,
+            "attributes": [],
+            "iswcs": [],
+            "disambiguation": "",
+            "id": "3561c7cc-e389-3d23-9453-74be771878d5"
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": ""
+        }
+      ],
+      "title": "6 préludes"
+    },
+    {
+      "id": "d164dfcd-2a3c-46b7-bf68-d5237e679ef0",
+      "video": false,
+      "disambiguation": "",
+      "length": 98453,
+      "first-release-date": "1978-11-25",
+      "title": "Album de la Juventud, Op. 68 : Nº 9 Canción Popular",
+      "relations": [
+        {
+          "ended": false,
+          "type": "performance",
+          "source-credit": "",
+          "attributes": [
+            "cover",
+            "instrumental"
+          ],
+          "target-credit": "",
+          "work": {
+            "type-id": null,
+            "language": "zxx",
+            "title": "Album für die Jugend, op. 68: IX. Volksliedchen",
+            "languages": [
+              "zxx"
+            ],
+            "type": null,
+            "id": "1a170438-0956-3f44-ad1d-e7271f974e86",
+            "disambiguation": "",
+            "iswcs": [],
+            "attributes": []
+          },
+          "direction": "forward",
+          "attribute-values": {},
+          "target-type": "work",
+          "end": null,
+          "attribute-ids": {
+            "cover": "1e8536bd-6eda-3822-8e78-1c0f4d3d2113",
+            "instrumental": "c031ed4f-c9bb-4394-8cf5-e8ce4db512ae"
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "begin": null
+        }
+      ]
+    },
+    {
+      "title": "24 Preludios - No.7 in A major",
+      "relations": [],
+      "length": 87000,
+      "first-release-date": "2009-05-26",
+      "video": false,
+      "id": "d16d1360-afe9-4d98-a032-7aa9995d3229",
+      "disambiguation": ""
+    },
+    {
+      "title": "Albada",
+      "relations": [],
+      "id": "d3f83b58-2a88-44bf-9cc4-9dbb20e776fc",
+      "video": false,
+      "disambiguation": "",
+      "length": null
+    },
+    {
+      "disambiguation": "",
+      "id": "d8bb5398-0e05-4b7f-bb57-ca4ab3cbc5b4",
+      "video": false,
+      "length": 877000,
+      "first-release-date": "2011",
+      "title": "»folias de España« Variations & Fugue for Guitar",
+      "relations": []
+    },
+    {
+      "relations": [],
+      "title": "11 Violin Sonata No. 1 in G minor, BWV 1001: Fugue",
+      "length": 310000,
+      "first-release-date": "2007",
+      "video": false,
+      "id": "d8db3fea-7c6f-4a81-985f-7cfc3f4617e7",
+      "disambiguation": ""
+    },
+    {
+      "video": false,
+      "id": "d8ee0846-a428-482f-8903-c0d7b7c346ee",
+      "disambiguation": "",
+      "length": 198120,
+      "first-release-date": "2006",
+      "title": "Allegretto (Sonatina In A Major)",
+      "relations": []
+    },
+    {
+      "video": false,
+      "id": "d9ac9dae-ea6f-43e3-8993-42f893cdb957",
+      "disambiguation": "",
+      "first-release-date": "2007",
+      "length": 215000,
+      "relations": [],
+      "title": "3 Violin Partita No. 1 in B minor, BWV 1002: Bourrée"
+    },
+    {
+      "relations": [
+        {
+          "ended": false,
+          "type": "performance",
+          "work": {
+            "languages": [
+              "zxx"
+            ],
+            "type": null,
+            "title": "Album für die Jugend, op. 68: XVI. Erster Verlust",
+            "language": "zxx",
+            "type-id": null,
+            "iswcs": [],
+            "attributes": [],
+            "disambiguation": "",
+            "id": "9d6a2c31-817a-3e74-9072-79129ba5a9e6"
+          },
+          "source-credit": "",
+          "attributes": [
+            "cover",
+            "instrumental"
+          ],
+          "target-credit": "",
+          "end": null,
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {
+            "cover": "1e8536bd-6eda-3822-8e78-1c0f4d3d2113",
+            "instrumental": "c031ed4f-c9bb-4394-8cf5-e8ce4db512ae"
+          },
+          "attribute-values": {},
+          "direction": "forward",
+          "target-type": "work",
+          "begin": null
+        }
+      ],
+      "title": "Album de la Juventud, Op. 68 : Nº 16 La Primera Lágrima",
+      "disambiguation": "",
+      "id": "dcc487ab-b9c6-4b8b-906d-e91af9faf555",
+      "video": false,
+      "first-release-date": "1978-11-25",
+      "length": 105413
+    },
+    {
+      "title": "Album de la Juventud, Op. 68 : Romanza",
+      "relations": [
+        {
+          "target-type": "work",
+          "attribute-values": {},
+          "direction": "forward",
+          "end": null,
+          "attribute-ids": {
+            "instrumental": "c031ed4f-c9bb-4394-8cf5-e8ce4db512ae",
+            "cover": "1e8536bd-6eda-3822-8e78-1c0f4d3d2113"
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "begin": null,
+          "type": "performance",
+          "ended": false,
+          "source-credit": "",
+          "target-credit": "",
+          "attributes": [
+            "cover",
+            "instrumental"
+          ],
+          "work": {
+            "language": "zxx",
+            "title": "Symphony no. 4 in D minor, op. 120: II. Romanza: Andante",
+            "languages": [
+              "zxx"
+            ],
+            "type": null,
+            "type-id": null,
+            "iswcs": [],
+            "attributes": [],
+            "id": "1bd16225-a50e-4631-a721-6f135f156961",
+            "disambiguation": "1841 original version"
+          }
+        }
+      ],
+      "first-release-date": "1978-11-25",
+      "length": 152147,
+      "video": false,
+      "id": "df359a46-80b4-4efc-9610-f3a03cdfcc37",
+      "disambiguation": ""
+    },
+    {
+      "title": "Albada n.º5",
+      "relations": [
+        {
+          "work": {
+            "attributes": [],
+            "iswcs": [],
+            "disambiguation": "",
+            "id": "2156d6f7-1c05-33eb-8f45-70dc184c81a5",
+            "type": null,
+            "languages": [],
+            "title": "Albada",
+            "language": null,
+            "type-id": null
+          },
+          "attributes": [],
+          "target-credit": "",
+          "source-credit": "",
+          "type": "performance",
+          "ended": false,
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "end": null,
+          "target-type": "work",
+          "direction": "forward",
+          "attribute-values": {}
+        }
+      ],
+      "disambiguation": "",
+      "id": "e4682aa6-504e-453b-b233-a3f3a34b866a",
+      "video": false,
+      "length": 105000,
+      "first-release-date": "1987"
+    },
+    {
+      "id": "e8012afc-b50f-4050-a984-abef4fa5bbd9",
+      "video": false,
+      "disambiguation": "",
+      "length": 64800,
+      "first-release-date": "1988",
+      "title": "A New Irish Tune",
+      "relations": [
+        {
+          "begin": null,
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "end": null,
+          "target-type": "work",
+          "attribute-values": {},
+          "direction": "forward",
+          "work": {
+            "type": null,
+            "languages": [],
+            "language": null,
+            "title": "A new Irish tune, Z. 646",
+            "type-id": null,
+            "attributes": [],
+            "iswcs": [],
+            "disambiguation": "",
+            "id": "6a1e15e9-916e-3432-a32d-fe12efc1a968"
+          },
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type": "performance",
+          "ended": false
+        }
+      ]
+    },
+    {
+      "title": "A New Irish Tune",
+      "relations": [
+        {
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "work": {
+            "id": "6a1e15e9-916e-3432-a32d-fe12efc1a968",
+            "disambiguation": "",
+            "attributes": [],
+            "iswcs": [],
+            "type-id": null,
+            "language": null,
+            "title": "A new Irish tune, Z. 646",
+            "type": null,
+            "languages": []
+          },
+          "ended": false,
+          "type": "performance",
+          "begin": null,
+          "direction": "forward",
+          "attribute-values": {},
+          "target-type": "work",
+          "attribute-ids": {},
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "end": null
+        }
+      ],
+      "video": false,
+      "id": "eda4951a-3778-4aa2-8c0d-de681fa894c7",
+      "disambiguation": "",
+      "first-release-date": "2006",
+      "length": 39000
+    },
+    {
+      "length": 70000,
+      "first-release-date": "2008-06",
+      "disambiguation": "",
+      "id": "f03cc3ea-309f-432b-a8eb-e6e817d80942",
+      "video": false,
+      "relations": [],
+      "title": "28 Short Pieces: Quasi lento"
+    },
+    {
+      "title": "24 Preludios - No.13 in F sharp major",
+      "relations": [],
+      "first-release-date": "2009-05-26",
+      "length": 96000,
+      "id": "f093cdfb-41ca-4ce0-925e-1827f17e422a",
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "id": "f0dc1b22-4718-4c49-93c8-ef910a13fcdd",
+      "video": false,
+      "disambiguation": "",
+      "first-release-date": "2001",
+      "length": 65000,
+      "title": "A New Irish Tune Z646",
+      "relations": []
+    },
+    {
+      "length": 139000,
+      "first-release-date": "2007",
+      "video": false,
+      "id": "f6069ddd-b3e9-4ae1-a774-79a4e8eb0639",
+      "disambiguation": "",
+      "title": "1 Cello Suite No. 1 in G major, BWV 1007: Prelude",
+      "relations": []
+    },
+    {
+      "length": 68413,
+      "first-release-date": "1978-11-25",
+      "disambiguation": "",
+      "id": "f8f82449-4e1a-450f-bb36-23bfadb54123",
+      "video": false,
+      "relations": [
+        {
+          "work": {
+            "type-id": null,
+            "language": "zxx",
+            "title": "Album für die Jugend, op. 68: I. Melodie",
+            "languages": [
+              "zxx"
+            ],
+            "type": null,
+            "id": "b28d39bf-ffbb-371b-8191-6a45a7d70533",
+            "disambiguation": "",
+            "iswcs": [],
+            "attributes": []
+          },
+          "target-credit": "",
+          "attributes": [
+            "cover",
+            "instrumental"
+          ],
+          "source-credit": "",
+          "type": "performance",
+          "ended": false,
+          "begin": null,
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attribute-ids": {
+            "cover": "1e8536bd-6eda-3822-8e78-1c0f4d3d2113",
+            "instrumental": "c031ed4f-c9bb-4394-8cf5-e8ce4db512ae"
+          },
+          "end": null,
+          "target-type": "work",
+          "direction": "forward",
+          "attribute-values": {}
+        }
+      ],
+      "title": "Album de la Juventud, Op. 68 : Nº 1 Melodía"
+    }
+  ],
+  "recording-offset": 0
+}

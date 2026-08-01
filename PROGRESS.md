@@ -20,8 +20,8 @@ Ver `PRD.md` para el diseño completo. Este archivo trackea el avance real contr
 
 | Criterio | Evidencia real |
 |---|---|
-| Bronze | 43 archivos (25 works + 18 recordings), timestamp en el nombre, contenido crudo sin transformar |
-| Contrato | 0 rechazos esta corrida (datos de MusicBrainz son estructurados/limpios — el contrato es una red de seguridad estructural, no el foco de la demo con esta fuente) |
+| Bronze | 172 archivos en `data/bronze/lote_1/` (regenerable, gitignored), timestamp en el nombre, contenido crudo sin transformar. Muestra real de 16 de esos archivos versionada en `data/bronze_sample/` (ver su `README.md`) — 4 timestamps de captura distintos para el mismo compositor/intérprete, evidencia de 2+ lotes crudos dentro del propio repo, no solo en la corrida local |
+| Contrato | Contrato validado end-to-end contra 3,453 registros reales; 0 rechazos esta corrida porque MusicBrainz entrega datos estructurados/limpios (no hay equivalente a una "página de desambiguación" de Wikipedia). Los 3 motivos de rechazo por entidad (`MISSING_MBID`, `MISSING_TITLE`, `MISSING_ARTIST`) están probados explícitamente con casos sintéticos en `tests/test_work_contracts.py` y `tests/test_recording_contracts.py`, y la persistencia en cuarentena (con motivo) en `tests/test_repository.py`. Válidos aterrizan en `staging_works`/`staging_recordings` (capa Silver en Postgres); inválidos en `quarantine_works`/`quarantine_recordings` con columna `reason`. Detalle ampliado en `docs/VALIDACION-FINAL-2026-08-01.pdf` |
 | Idempotencia | 3,439 `filas_nuevas` → 0 al reprocesar el mismo lote (works 1643→0, recordings 1796→0) |
 | Duplicados | 0 duplicados sobre 1,643 works + 1,796 recordings = 3,439 filas curadas |
 | Gold | índice FAISS unificado con 3,439 vectores reales; "Recuerdos de la Alhambra" devuelve tanto la grabación de Segovia como la obra de Tárrega en la misma tabla — prueba real de búsqueda cruzada texto/estructurado |

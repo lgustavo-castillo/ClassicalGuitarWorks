@@ -1,0 +1,1573 @@
+{
+  "recordings": [
+    {
+      "length": 410618,
+      "id": "002a76a1-605f-40c6-9695-51cc21059ceb",
+      "first-release-date": "1992",
+      "title": "Aria con Variazioni, La Frescobalda",
+      "video": false,
+      "relations": [
+        {
+          "work": {
+            "disambiguation": "for guitar, Segovia",
+            "iswcs": [],
+            "languages": [
+              "zxx"
+            ],
+            "type-id": null,
+            "attributes": [],
+            "id": "74df548b-0c40-4e3f-b73a-05f6a5591516",
+            "title": "Il secondo libro di toccate: Aria detta la Frescobalda, F 3.32",
+            "language": "zxx",
+            "type": null
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "work",
+          "ended": false,
+          "direction": "forward",
+          "type": "performance"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "length": null,
+      "id": "03f0b12f-af45-4a13-b60b-106e7bdea6ce",
+      "first-release-date": "2000",
+      "title": "Bach - Double (From Violin Partita .1)",
+      "video": false,
+      "relations": []
+    },
+    {
+      "disambiguation": "",
+      "video": false,
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "work": {
+            "disambiguation": "catch-all for arrangements",
+            "languages": [
+              "zxx"
+            ],
+            "iswcs": [],
+            "type-id": null,
+            "attributes": [],
+            "id": "97c72148-6959-4941-9f98-8616e8060292",
+            "title": "Violin Partita no. 1 in B minor, BWV 1002: VII. Tempo di Borea",
+            "language": "zxx",
+            "type": null
+          },
+          "type": "performance",
+          "target-type": "work",
+          "direction": "forward",
+          "ended": true,
+          "end": "1967-03",
+          "begin": "1967-03",
+          "attribute-ids": {}
+        }
+      ],
+      "first-release-date": "1987",
+      "id": "055777f7-6c7d-49b3-98f4-1cab44a443a6",
+      "title": "Bourree (dalla Partita per violino in si minore)",
+      "length": 216000
+    },
+    {
+      "disambiguation": "",
+      "video": false,
+      "relations": [],
+      "id": "078b6836-9de0-4823-9695-b684bd7d21b7",
+      "first-release-date": "2008",
+      "title": "Andaluza (Playera) (From 12 Danzas Españolas Op.37)",
+      "length": 273880
+    },
+    {
+      "disambiguation": "",
+      "video": false,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "work": {
+            "language": "zxx",
+            "type": null,
+            "attributes": [],
+            "id": "74df548b-0c40-4e3f-b73a-05f6a5591516",
+            "title": "Il secondo libro di toccate: Aria detta la Frescobalda, F 3.32",
+            "type-id": null,
+            "disambiguation": "for guitar, Segovia",
+            "languages": [
+              "zxx"
+            ],
+            "iswcs": []
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "ended": false,
+          "target-type": "work",
+          "direction": "forward",
+          "type": "performance",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "length": 396013,
+      "id": "08d4d0ee-59da-4f93-99d3-21a281a4ae42",
+      "title": "Aria detta la Frescobalda & Corrente",
+      "first-release-date": "2005"
+    },
+    {
+      "first-release-date": "1997",
+      "id": "091c2147-d114-49f4-b1cb-88162b940a1b",
+      "title": "Barcarola",
+      "length": 165506,
+      "video": false,
+      "relations": [
+        {
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "performance",
+          "ended": false,
+          "target-type": "work",
+          "direction": "forward",
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "work": {
+            "language": "zxx",
+            "type": null,
+            "attributes": [],
+            "title": "Cavatina: IV. Barcarole",
+            "id": "379028ea-2732-468d-a740-4d2ef57658be",
+            "type-id": null,
+            "disambiguation": "",
+            "languages": [
+              "zxx"
+            ],
+            "iswcs": []
+          },
+          "attribute-values": {},
+          "target-credit": "",
+          "source-credit": "",
+          "attributes": []
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "relations": [],
+      "video": false,
+      "length": 91000,
+      "id": "0c5681df-ae5c-49d5-8b32-44012fc1c81b",
+      "title": "Bourrée from Suite for Lute, BWV 996 (Instrumental)",
+      "first-release-date": "2012-07-06",
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "id": "0f117a77-6512-41b2-8897-406c3e2e1c3f",
+      "first-release-date": "2002-10-01",
+      "title": "Andantino variato (after Paganini)",
+      "length": 460413,
+      "relations": [
+        {
+          "target-type": "work",
+          "ended": false,
+          "direction": "forward",
+          "type": "performance",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "work": {
+            "attributes": [],
+            "title": "Andantino variato, after Paganini",
+            "id": "b7512afa-1e31-35ba-b0a7-cda7a8c895a2",
+            "language": null,
+            "type": null,
+            "disambiguation": "",
+            "iswcs": [],
+            "languages": [],
+            "type-id": null
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0"
+        }
+      ],
+      "video": false
+    },
+    {
+      "video": false,
+      "relations": [],
+      "id": "0fdf2985-eb36-4e63-89e4-714098f515bc",
+      "title": "Andantino Variato on a Theme by Paganini",
+      "first-release-date": "2007",
+      "length": 459000,
+      "disambiguation": ""
+    },
+    {
+      "length": 172000,
+      "title": "Andante (Instrumental)",
+      "id": "109ad2d0-0e69-472a-bcf4-8fae7087b304",
+      "first-release-date": "2012-07-06",
+      "video": false,
+      "relations": [],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "id": "1565c742-4518-4f28-8322-df84e2759d3e",
+      "first-release-date": "2006",
+      "title": "Bourrée",
+      "length": 57000,
+      "video": false,
+      "relations": [
+        {
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "work": {
+            "attributes": [],
+            "title": "Suite in D minor: III. Bourrée",
+            "id": "b8dba517-a642-31b8-accc-c0b12e30f666",
+            "language": null,
+            "type": null,
+            "disambiguation": "",
+            "iswcs": [],
+            "languages": [],
+            "type-id": null
+          },
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "type": "performance",
+          "target-type": "work",
+          "ended": false,
+          "direction": "forward"
+        }
+      ]
+    },
+    {
+      "relations": [],
+      "video": false,
+      "id": "17cf2660-98c9-4c44-91d3-2a04239b3ecf",
+      "first-release-date": "2001",
+      "title": "Aria and Variations / La Frescobalda",
+      "length": 413000,
+      "disambiguation": ""
+    },
+    {
+      "relations": [],
+      "video": false,
+      "length": 427373,
+      "id": "18aac1f5-7311-4dc6-830a-76d5efce92dd",
+      "first-release-date": "1975",
+      "title": "Andante Largo Em Dó Menor E Minueto Em Dó Maior",
+      "disambiguation": ""
+    },
+    {
+      "id": "1994f34f-7b5a-402a-a8b1-441e80a118f8",
+      "title": "Allegro Moderato",
+      "first-release-date": "2006",
+      "length": 265693,
+      "video": false,
+      "relations": [],
+      "disambiguation": ""
+    },
+    {
+      "id": "1aee5254-aa23-48c6-acf8-cf85402845c2",
+      "title": "Bach - Allemande (For Lute)",
+      "first-release-date": "2000",
+      "length": null,
+      "relations": [],
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "length": 117000,
+      "first-release-date": "2002",
+      "id": "1db6d70d-4111-43e0-95d7-e6f4018d5f8a",
+      "title": "Allemande from Suite no.1 for Lute BWV 996, HMV D 1536, May 15 1928",
+      "video": false,
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "work": {
+            "type": null,
+            "language": null,
+            "id": "e82de7b7-78d7-44a5-84f8-c1318e68f793",
+            "title": "Suite in E minor, BWV 996: II. Allemande",
+            "attributes": [],
+            "type-id": null,
+            "languages": [],
+            "iswcs": [],
+            "disambiguation": "catch-all for arrangements"
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "ended": true,
+          "target-type": "work",
+          "direction": "forward",
+          "type": "performance",
+          "begin": "1928-05-15",
+          "attribute-ids": {},
+          "end": "1928-05-15"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "first-release-date": "2006",
+      "id": "1f80fc0f-3dbf-46cf-baa1-5778b19d8b9c",
+      "title": "Bourree",
+      "length": 54640,
+      "video": false,
+      "relations": []
+    },
+    {
+      "video": false,
+      "relations": [],
+      "title": "Bouree",
+      "id": "1ffb0609-eb88-404a-8be6-a9ba0130c163",
+      "length": null,
+      "disambiguation": ""
+    },
+    {
+      "video": false,
+      "relations": [],
+      "length": 217000,
+      "title": "Baile de Luis Alonso: Intermezzo",
+      "id": "20f64228-63a1-4f85-8e53-5876a1763de8",
+      "first-release-date": "1998-11-03",
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "title": "Berceuse et Danse",
+      "id": "249a01e0-f06e-4ed7-8944-8f105f3129e2",
+      "length": 330000,
+      "video": false,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": "1972-10-27",
+          "end": "1972-10-27",
+          "direction": "forward",
+          "target-type": "work",
+          "ended": true,
+          "type": "performance",
+          "work": {
+            "attributes": [],
+            "id": "2ee26782-294e-4137-a624-6b7162153692",
+            "title": "Berceuse et Danse",
+            "language": "zxx",
+            "type": null,
+            "disambiguation": "",
+            "languages": [
+              "zxx"
+            ],
+            "iswcs": [],
+            "type-id": null
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {}
+        }
+      ]
+    },
+    {
+      "title": "Andaluza - Danza Espanola, Op. 37, No. 5",
+      "id": "253c971f-98fe-4e94-afeb-9ee4cd238180",
+      "first-release-date": "2013-07-05",
+      "length": 308000,
+      "relations": [],
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "video": false,
+      "relations": [],
+      "id": "258682d7-1da6-4c34-acc3-7c6205240561",
+      "title": "Andaluza - Danza Espanola, Op. 37, No. 5",
+      "first-release-date": "2013",
+      "length": 309000,
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "title": "Bach - Gavote en Rondeau (From Violin Partita .2)",
+      "id": "26cf1c00-fb36-4539-bea7-2d8e9b966faf",
+      "first-release-date": "2000",
+      "length": null,
+      "video": false,
+      "relations": []
+    },
+    {
+      "disambiguation": "",
+      "video": false,
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "work": {
+            "type-id": null,
+            "disambiguation": "",
+            "iswcs": [],
+            "languages": [],
+            "language": null,
+            "type": null,
+            "attributes": [],
+            "title": "Suite in D minor: III. Bourrée",
+            "id": "b8dba517-a642-31b8-accc-c0b12e30f666"
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "direction": "forward",
+          "target-type": "work",
+          "ended": false,
+          "type": "performance",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null
+        }
+      ],
+      "length": 54000,
+      "first-release-date": "2002",
+      "id": "2ade7b46-7d10-4e66-bf82-0e0d499b5d01",
+      "title": "Bourrée"
+    },
+    {
+      "disambiguation": "",
+      "id": "2c31ef19-5d1f-48a6-89c3-9604200f5025",
+      "title": "Asturias",
+      "first-release-date": "2021-03-05",
+      "length": 387000,
+      "relations": [
+        {
+          "work": {
+            "type": null,
+            "language": "zxx",
+            "id": "c9790161-7aaf-4ddb-9c78-caf216666617",
+            "title": "Suite española no. 1, op. 47: V. Asturias (Leyenda)",
+            "attributes": [],
+            "type-id": null,
+            "languages": [
+              "zxx"
+            ],
+            "iswcs": [],
+            "disambiguation": "catch-all for arrangements"
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "work",
+          "ended": false,
+          "direction": "forward",
+          "type": "performance"
+        }
+      ],
+      "video": false
+    },
+    {
+      "disambiguation": "",
+      "length": null,
+      "id": "3078a376-91da-4644-8b71-7d01ac39bb1b",
+      "title": "Bourée",
+      "first-release-date": "2006-08-15",
+      "relations": [],
+      "video": false
+    },
+    {
+      "length": 227600,
+      "id": "30a2269b-0637-47ab-85e3-7c38ce430911",
+      "first-release-date": "1997",
+      "title": "Bourrée",
+      "relations": [],
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "length": 46093,
+      "title": "Bourrée",
+      "id": "34ff76ec-1c13-459c-888c-14d0ba225afb",
+      "relations": [],
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "relations": [
+        {
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "work": {
+            "languages": [],
+            "iswcs": [],
+            "disambiguation": "",
+            "type-id": null,
+            "id": "b7512afa-1e31-35ba-b0a7-cda7a8c895a2",
+            "title": "Andantino variato, after Paganini",
+            "attributes": [],
+            "type": null,
+            "language": null
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "ended": false,
+          "target-type": "work",
+          "direction": "forward",
+          "type": "performance",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null
+        }
+      ],
+      "video": false,
+      "title": "Andantino variato (after Paganini)",
+      "id": "37651d07-10cf-44eb-a3af-17cd40d9b56e",
+      "first-release-date": "1991",
+      "length": 459000,
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "video": false,
+      "relations": [
+        {
+          "type": "performance",
+          "target-type": "work",
+          "direction": "forward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "work": {
+            "language": "zxx",
+            "type": null,
+            "attributes": [],
+            "id": "74df548b-0c40-4e3f-b73a-05f6a5591516",
+            "title": "Il secondo libro di toccate: Aria detta la Frescobalda, F 3.32",
+            "type-id": null,
+            "disambiguation": "for guitar, Segovia",
+            "iswcs": [],
+            "languages": [
+              "zxx"
+            ]
+          }
+        }
+      ],
+      "length": 320000,
+      "first-release-date": "2009-05-26",
+      "id": "3789b1dc-e57e-45bb-8b06-8a04559fd588",
+      "title": "Aria con variazioni detta la Frescobalda"
+    },
+    {
+      "disambiguation": "",
+      "title": "Bourree",
+      "id": "38b5a602-b904-437c-8afe-5fa5dc05881f",
+      "length": null,
+      "relations": [],
+      "video": false
+    },
+    {
+      "disambiguation": "",
+      "length": 178000,
+      "first-release-date": "2011",
+      "id": "3b2a004e-9ce7-4a8a-99bc-2da48138f67b",
+      "title": "Arada",
+      "video": false,
+      "relations": []
+    },
+    {
+      "video": false,
+      "relations": [],
+      "id": "3f6db99e-0e1a-4e46-a22c-1b1389a33b38",
+      "first-release-date": "1999",
+      "title": "Arada",
+      "length": 179819,
+      "disambiguation": ""
+    },
+    {
+      "length": 400626,
+      "id": "41cf982f-ac74-4972-a76b-73c7a888bbc4",
+      "title": "Aria e corrente",
+      "first-release-date": "2002-10-01",
+      "relations": [
+        {
+          "target-type": "work",
+          "ended": false,
+          "direction": "forward",
+          "type": "performance",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "work": {
+            "iswcs": [],
+            "languages": [
+              "zxx"
+            ],
+            "disambiguation": "for guitar, Segovia",
+            "type-id": null,
+            "id": "74df548b-0c40-4e3f-b73a-05f6a5591516",
+            "title": "Il secondo libro di toccate: Aria detta la Frescobalda, F 3.32",
+            "attributes": [],
+            "type": null,
+            "language": "zxx"
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0"
+        }
+      ],
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "id": "44d9af36-0b09-4276-9ab2-5f9b3588634f",
+      "title": "Allemande",
+      "first-release-date": "1995",
+      "length": 142800,
+      "relations": [],
+      "video": false
+    },
+    {
+      "disambiguation": "",
+      "id": "45a67417-1c41-434c-9437-96171a0b1949",
+      "first-release-date": "2006",
+      "title": "Arada (Suite Castellana)",
+      "length": 176640,
+      "video": false,
+      "relations": []
+    },
+    {
+      "disambiguation": "",
+      "first-release-date": "1988",
+      "id": "47b0c618-bd71-41ed-9979-f00341fa682b",
+      "title": "Bourree",
+      "length": 280893,
+      "video": false,
+      "relations": []
+    },
+    {
+      "first-release-date": "1994",
+      "id": "4fc06c24-36c6-4d20-a44a-461b4886e384",
+      "title": "Arada",
+      "length": 177466,
+      "video": false,
+      "relations": [],
+      "disambiguation": ""
+    },
+    {
+      "length": 458000,
+      "id": "51f22cfe-3baa-4624-bc2b-4efa69385049",
+      "first-release-date": "2004-04-30",
+      "title": "Andantino Variato",
+      "video": false,
+      "relations": [],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "id": "55978178-c6fe-42cb-9598-20952d2245d2",
+      "first-release-date": "2001",
+      "title": "Allemande (Lute Suite)",
+      "length": 115133,
+      "video": false,
+      "relations": []
+    },
+    {
+      "disambiguation": "",
+      "length": null,
+      "title": "Allegro Moderato",
+      "id": "55fb6180-fec4-47ed-ac56-740eb576d4ab",
+      "video": false,
+      "relations": []
+    },
+    {
+      "video": false,
+      "relations": [],
+      "id": "57c2af2a-a327-4841-922a-cbc2c80935eb",
+      "first-release-date": "1952",
+      "title": "Ballet",
+      "length": null,
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "relations": [
+        {
+          "target-type": "work",
+          "ended": false,
+          "direction": "forward",
+          "type": "performance",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "work": {
+            "disambiguation": "",
+            "iswcs": [],
+            "languages": [],
+            "type-id": null,
+            "attributes": [],
+            "title": "Allemande",
+            "id": "a680f719-9961-32a2-9b74-9ac82468aa98",
+            "language": null,
+            "type": null
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0"
+        }
+      ],
+      "video": false,
+      "id": "59f4bc0a-ba58-43a8-a542-b0224bf27860",
+      "title": "Allemande",
+      "first-release-date": "1954",
+      "length": 158000
+    },
+    {
+      "disambiguation": "",
+      "length": null,
+      "id": "5cb4b1be-7822-44d3-b078-4411d917ae5d",
+      "title": "Ballet",
+      "relations": [],
+      "video": false
+    },
+    {
+      "disambiguation": "",
+      "title": "Allemande in A minor",
+      "id": "5da77a35-ebe6-4c51-b087-f8233800b7fe",
+      "first-release-date": "1973",
+      "length": 138000,
+      "video": false,
+      "relations": []
+    },
+    {
+      "disambiguation": "",
+      "relations": [],
+      "video": false,
+      "id": "60e799a4-7ac7-40e8-8df7-e6862bff9d1a",
+      "title": "Bourrée (Instrumental)",
+      "first-release-date": "2012-07-06",
+      "length": 55000
+    },
+    {
+      "relations": [],
+      "video": false,
+      "title": "Allegro",
+      "id": "65469c56-0467-4a7c-91e0-7bb6a38ab18b",
+      "length": null,
+      "disambiguation": ""
+    },
+    {
+      "length": 45246,
+      "id": "66edde0c-8c2c-43d3-9b8c-e14822537317",
+      "first-release-date": "1999",
+      "title": "Bourree",
+      "video": false,
+      "relations": [],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "length": 400213,
+      "id": "67cb4450-e96b-492e-8d8e-508adb5788ef",
+      "first-release-date": "2007",
+      "title": "Aria detta la Frescobaldi & Corrente (Frescobaldi)",
+      "relations": [],
+      "video": false
+    },
+    {
+      "length": null,
+      "first-release-date": "2000",
+      "id": "6b88f2da-3749-4f9b-a761-c657b7179827",
+      "title": "Bach - Sarabande (For Lute)",
+      "relations": [],
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "first-release-date": "1988",
+      "id": "6de01d4b-1f81-4830-a4c4-82c36b5c75a1",
+      "title": "Allemande",
+      "length": 108200,
+      "relations": [],
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "relations": [],
+      "video": false,
+      "id": "6f3c216d-8c00-4f95-bd57-cb9010f6461e",
+      "title": "Bourree",
+      "first-release-date": "1952",
+      "length": null,
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "length": 54253,
+      "id": "6f4910eb-d475-4e0d-be13-30443fbf47ae",
+      "title": "Bourrée",
+      "video": false,
+      "relations": []
+    },
+    {
+      "disambiguation": "",
+      "relations": [],
+      "video": false,
+      "length": null,
+      "first-release-date": "2000",
+      "id": "6fe9bb44-1405-498c-8e3a-22933af9136b",
+      "title": "Bach - Prelude for lute"
+    },
+    {
+      "disambiguation": "",
+      "relations": [],
+      "video": false,
+      "id": "7045cf32-2549-44b9-b434-9a972bcbff4d",
+      "title": "Arada (Suite Castellana)",
+      "length": null
+    },
+    {
+      "disambiguation": "",
+      "video": false,
+      "relations": [],
+      "title": "Allemande",
+      "id": "7167195e-a563-466e-bbc2-52b5eeaf9df2",
+      "first-release-date": "2004-04-30",
+      "length": 158000
+    },
+    {
+      "id": "7355bb93-eeb8-4a39-b21e-865b53170362",
+      "title": "Allemande From Suite in E minor",
+      "length": 117133,
+      "relations": [],
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "title": "Aria con variazione",
+      "id": "77769ca0-febd-4664-844c-f325ca4c998e",
+      "first-release-date": "2006-08-15",
+      "length": null,
+      "video": false,
+      "relations": [],
+      "disambiguation": ""
+    },
+    {
+      "length": 261466,
+      "title": "Bailecito del Rebozo",
+      "id": "7bd4e807-9add-4add-a318-dbde6565b001",
+      "first-release-date": "1993",
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "work",
+          "ended": false,
+          "direction": "forward",
+          "type": "performance",
+          "work": {
+            "attributes": [],
+            "title": "Sonata mexicana: I. Bailecito del rebozo. Allegro moderato",
+            "id": "aecc984e-40f9-4a8d-aede-49d61d2e6fe0",
+            "language": "zxx",
+            "type": null,
+            "disambiguation": "",
+            "languages": [
+              "zxx"
+            ],
+            "iswcs": [],
+            "type-id": null
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ],
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "video": false,
+      "relations": [],
+      "length": 55720,
+      "id": "7ff89cb3-b304-469d-ba58-d2a4a72144a8",
+      "title": "Bouree",
+      "first-release-date": "2002"
+    },
+    {
+      "disambiguation": "",
+      "first-release-date": "2008",
+      "id": "80eaba07-7c63-4d01-81a2-b3a8d77f86f5",
+      "title": "Andrés Segovia - Estudio sin luz",
+      "length": 114426,
+      "video": false,
+      "relations": []
+    },
+    {
+      "disambiguation": "",
+      "video": false,
+      "relations": [],
+      "length": null,
+      "title": "Arada (Suite Castellana)",
+      "id": "88eb4009-f16a-44d1-abeb-c34261424d76"
+    },
+    {
+      "length": 383160,
+      "id": "8c049a67-481f-46b2-8652-753d57f5a0b2",
+      "first-release-date": "1995",
+      "title": "Asturias (Leyenda)",
+      "video": false,
+      "relations": [],
+      "disambiguation": ""
+    },
+    {
+      "title": "Andantino (Sor)",
+      "id": "945c4f57-c032-4b02-8422-2f28680a59bd",
+      "first-release-date": "2007",
+      "length": 194520,
+      "video": false,
+      "relations": [],
+      "disambiguation": ""
+    },
+    {
+      "video": false,
+      "relations": [],
+      "first-release-date": "2006-03",
+      "id": "95e98add-c4d7-4e3c-80c0-6f0c268b2c95",
+      "title": "Andante",
+      "length": 167000,
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "video": false,
+      "relations": [],
+      "title": "Bourree",
+      "id": "97772bf0-c89e-43e8-a1db-74e665ba8fdb",
+      "first-release-date": "1988",
+      "length": 52760
+    },
+    {
+      "relations": [],
+      "video": false,
+      "length": 47506,
+      "id": "9ceb13d4-31b7-43c1-a71d-7e1b8b3b44be",
+      "first-release-date": "2006",
+      "title": "Bouree",
+      "disambiguation": ""
+    },
+    {
+      "video": false,
+      "relations": [
+        {
+          "work": {
+            "iswcs": [],
+            "languages": [],
+            "disambiguation": "",
+            "type-id": null,
+            "id": "6072ac34-4232-3d97-818c-4efbd2c9c19e",
+            "title": "Sonate brillant for guitar in C major, op. 15: I. Allegro spirito",
+            "attributes": [],
+            "type": null,
+            "language": null
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
+          "attribute-values": {},
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "work",
+          "ended": false,
+          "direction": "forward",
+          "type": "performance"
+        }
+      ],
+      "first-release-date": "2005",
+      "id": "a110ae79-8bed-4a6e-b8bb-fcb08e80b5ca",
+      "title": "Allegro from Sonata Op. 15",
+      "length": 348720,
+      "disambiguation": ""
+    },
+    {
+      "video": false,
+      "relations": [],
+      "length": 261000,
+      "first-release-date": "2001",
+      "id": "a1719ed1-2e73-4170-9839-65641542fe14",
+      "title": "Bailecito Del Rebozo",
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "id": "a23ae3e4-3cf3-4082-8451-9f19dae9979b",
+      "first-release-date": "1968",
+      "title": "Allegro (From Sonatina)",
+      "length": 212306,
+      "relations": [],
+      "video": false
+    },
+    {
+      "disambiguation": "",
+      "id": "a5ba9b56-3622-480c-8825-9c8068935fa3",
+      "first-release-date": "1998-11-03",
+      "title": "Boda de Luis Alonso: Intermezzo",
+      "length": 373000,
+      "video": false,
+      "relations": []
+    },
+    {
+      "disambiguation": "",
+      "relations": [],
+      "video": false,
+      "id": "a69bb2bf-591b-4aba-a8c0-70330f1398d5",
+      "title": "Barcarola",
+      "first-release-date": "2004-04-30",
+      "length": 205000
+    },
+    {
+      "length": 193000,
+      "first-release-date": "2019-08-02",
+      "id": "aa4bfcbb-0ad6-475e-a2c8-d12ba42bb10e",
+      "title": "Andantino op. 2 no. 3",
+      "video": false,
+      "relations": [
+        {
+          "type": "performance",
+          "target-type": "work",
+          "direction": "forward",
+          "ended": false,
+          "end": null,
+          "begin": null,
+          "attribute-ids": {},
+          "target-credit": "",
+          "attribute-values": {},
+          "source-credit": "",
+          "attributes": [],
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "work": {
+            "id": "c079d2a5-4429-47f9-afd8-36e5b2b9d9b4",
+            "title": "Six Divertimenti, op. 2: No. 3. Andantino",
+            "attributes": [],
+            "type": null,
+            "language": "zxx",
+            "languages": [
+              "zxx"
+            ],
+            "iswcs": [],
+            "disambiguation": "",
+            "type-id": null
+          }
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "relations": [],
+      "video": false,
+      "length": 199240,
+      "title": "Bouree and Double in B minor I",
+      "id": "ab64a472-2b7b-4387-ac5b-4c3c1ea9ab2a",
+      "first-release-date": "1994"
+    },
+    {
+      "id": "ae757047-349a-4e0d-a104-713a0f054852",
+      "first-release-date": "1994",
+      "title": "Andantino (Divertimento, Op. 2, No. 3)",
+      "length": 180400,
+      "video": false,
+      "relations": [],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "id": "b2a95044-da08-4327-82f8-a4e0fe245d70",
+      "title": "Bianco fiore",
+      "first-release-date": "2008",
+      "length": 37466,
+      "video": false,
+      "relations": [
+        {
+          "work": {
+            "type-id": null,
+            "disambiguation": "",
+            "iswcs": [],
+            "languages": [],
+            "language": null,
+            "type": null,
+            "attributes": [],
+            "id": "43e8f07d-e3cb-468c-9c7a-bd1a87f1c87e",
+            "title": "Bianco fiore"
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "source-credit": "",
+          "attributes": [],
+          "target-credit": "",
+          "attribute-values": {},
+          "begin": "1955",
+          "attribute-ids": {},
+          "end": "1955",
+          "target-type": "work",
+          "direction": "forward",
+          "ended": true,
+          "type": "performance"
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "first-release-date": "1975",
+      "id": "b5131f34-5f72-40e7-92f6-d166cac5c491",
+      "title": "Bouree",
+      "length": 208733,
+      "relations": [],
+      "video": false
+    },
+    {
+      "relations": [],
+      "video": false,
+      "title": "Allegretto in C",
+      "id": "b8697ec0-36fa-4b88-be32-03c525974799",
+      "first-release-date": "1995",
+      "length": 70400,
+      "disambiguation": ""
+    },
+    {
+      "length": 380000,
+      "title": "Asturias",
+      "id": "c36bd56d-eaf9-44c9-bb9c-ca176721bafb",
+      "first-release-date": "2001",
+      "video": false,
+      "relations": [],
+      "disambiguation": ""
+    },
+    {
+      "video": false,
+      "relations": [],
+      "id": "c5d31e48-7a52-4ed8-86b6-f20e1dea433a",
+      "first-release-date": "2000",
+      "title": "Bach - Sarabande (From Violin Partita .1)",
+      "length": null,
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "video": false,
+      "relations": [
+        {
+          "work": {
+            "iswcs": [],
+            "languages": [
+              "zxx"
+            ],
+            "disambiguation": "catch-all for arrangements",
+            "type-id": null,
+            "id": "c9790161-7aaf-4ddb-9c78-caf216666617",
+            "title": "Suite española no. 1, op. 47: V. Asturias (Leyenda)",
+            "attributes": [],
+            "type": null,
+            "language": "zxx"
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "work",
+          "ended": false,
+          "direction": "forward",
+          "type": "performance"
+        }
+      ],
+      "length": 380000,
+      "first-release-date": "1996",
+      "id": "ca04be6c-ac7d-415e-b38e-9c1054ef95f8",
+      "title": "Asturias (Leyenda)"
+    },
+    {
+      "length": 53240,
+      "id": "cb9691e0-32ec-4e0e-924c-262d296c65d7",
+      "title": "Bourée",
+      "first-release-date": "2008",
+      "video": false,
+      "relations": [],
+      "disambiguation": ""
+    },
+    {
+      "title": "Bouree and Double in B minor II",
+      "id": "d21017ef-1832-4b78-893c-4b6b42264eb6",
+      "first-release-date": "1994",
+      "length": 169333,
+      "relations": [],
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "id": "d70800c2-3809-41ff-a202-e50617150a0b",
+      "title": "Aria detta la Frescobalda",
+      "first-release-date": "2008",
+      "length": 398573,
+      "video": false,
+      "relations": [
+        {
+          "attributes": [],
+          "source-credit": "",
+          "attribute-values": {},
+          "target-credit": "",
+          "work": {
+            "type": null,
+            "language": "zxx",
+            "title": "Il secondo libro di toccate: Aria detta la Frescobalda, F 3.32",
+            "id": "74df548b-0c40-4e3f-b73a-05f6a5591516",
+            "attributes": [],
+            "type-id": null,
+            "iswcs": [],
+            "languages": [
+              "zxx"
+            ],
+            "disambiguation": "for guitar, Segovia"
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "target-type": "work",
+          "ended": true,
+          "direction": "forward",
+          "type": "performance",
+          "attribute-ids": {},
+          "begin": "1954-04",
+          "end": "1954-04"
+        }
+      ],
+      "disambiguation": ""
+    },
+    {
+      "length": 175146,
+      "title": "Arada (Suite Castellana)",
+      "id": "d9266f62-8a18-471a-8e29-e67a83cfeb3e",
+      "first-release-date": "2006",
+      "relations": [],
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "length": null,
+      "first-release-date": "2006-08-15",
+      "id": "dd9fa6da-650e-480b-a9ae-3e9b69058f9b",
+      "title": "Barcarola",
+      "video": false,
+      "relations": []
+    },
+    {
+      "video": false,
+      "relations": [],
+      "length": 333000,
+      "id": "de199c71-dd39-4732-a135-1f106dc370f4",
+      "first-release-date": "2001",
+      "title": "Berceuse Et Danse",
+      "disambiguation": ""
+    },
+    {
+      "first-release-date": "1952",
+      "id": "df334d0a-821c-4ab3-a8f9-bd7bd925c8df",
+      "title": "Andantino Variato",
+      "length": null,
+      "relations": [],
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "length": 332226,
+      "id": "e4af17d8-69e5-4328-9d98-8f9b1d7d499d",
+      "first-release-date": "1993",
+      "title": "Berceuse et Dance",
+      "video": false,
+      "relations": [
+        {
+          "ended": false,
+          "target-type": "work",
+          "direction": "forward",
+          "type": "performance",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": "",
+          "work": {
+            "title": "Berceuse et Danse",
+            "id": "2ee26782-294e-4137-a624-6b7162153692",
+            "attributes": [],
+            "type": null,
+            "language": "zxx",
+            "languages": [
+              "zxx"
+            ],
+            "iswcs": [],
+            "disambiguation": "",
+            "type-id": null
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0"
+        }
+      ]
+    },
+    {
+      "id": "e4f42e25-f551-42f1-90e4-184f5f6651e4",
+      "first-release-date": "1994",
+      "title": "Allegro",
+      "length": 192000,
+      "video": false,
+      "relations": [],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "relations": [],
+      "video": false,
+      "first-release-date": "2001",
+      "id": "e873712d-11c0-4eb4-89dd-8ca02160decf",
+      "title": "Barcarola",
+      "length": 165000
+    },
+    {
+      "disambiguation": "",
+      "length": 52826,
+      "id": "ec2ab060-b645-474c-a616-c983f88547f4",
+      "first-release-date": "2001",
+      "title": "Bourrée",
+      "video": false,
+      "relations": [
+        {
+          "type": "performance",
+          "ended": false,
+          "target-type": "work",
+          "direction": "forward",
+          "end": null,
+          "attribute-ids": {},
+          "begin": null,
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "work": {
+            "languages": [],
+            "iswcs": [],
+            "disambiguation": "",
+            "type-id": null,
+            "id": "b8dba517-a642-31b8-accc-c0b12e30f666",
+            "title": "Suite in D minor: III. Bourrée",
+            "attributes": [],
+            "type": null,
+            "language": null
+          }
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "video": false,
+      "relations": [
+        {
+          "attribute-values": {},
+          "target-credit": "",
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "work": {
+            "languages": [],
+            "iswcs": [],
+            "disambiguation": "",
+            "type-id": null,
+            "id": "44204488-9c7e-4703-9197-9ede76f3b58a",
+            "title": "Suite castellana: II. Arada",
+            "attributes": [],
+            "type": null,
+            "language": null
+          },
+          "type": "performance",
+          "target-type": "work",
+          "direction": "forward",
+          "ended": false,
+          "end": null,
+          "attribute-ids": {},
+          "begin": null
+        }
+      ],
+      "length": 205000,
+      "title": "Arada",
+      "id": "ee5aa46b-2969-4602-aadb-2c1170ed365b",
+      "first-release-date": "1987"
+    },
+    {
+      "length": 52706,
+      "title": "Bourree",
+      "id": "eefa43b0-4200-4e55-9db3-344ed0afa55c",
+      "video": false,
+      "relations": [],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "video": false,
+      "relations": [
+        {
+          "type": "performance",
+          "direction": "forward",
+          "target-type": "work",
+          "ended": true,
+          "end": "1958-01",
+          "attribute-ids": {},
+          "begin": "1958-01",
+          "target-credit": "",
+          "attribute-values": {},
+          "attributes": [],
+          "source-credit": "",
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "work": {
+            "disambiguation": "",
+            "languages": [
+              "zxx"
+            ],
+            "iswcs": [],
+            "type-id": null,
+            "attributes": [],
+            "id": "192bd372-a286-46b5-a739-d15e07746fc6",
+            "title": "Impresiones musicales, op. 2: 5. Antaño",
+            "language": "zxx",
+            "type": null
+          }
+        }
+      ],
+      "id": "f2382282-665a-4294-a72e-c27e38636c97",
+      "title": "Antaño",
+      "first-release-date": "1989",
+      "length": 150000
+    },
+    {
+      "disambiguation": "",
+      "relations": [],
+      "video": false,
+      "length": 227000,
+      "title": "Bourre",
+      "id": "f2a23548-4cd3-4083-ac20-90773b040692",
+      "first-release-date": "2001"
+    },
+    {
+      "title": "Allemande",
+      "id": "f6e21d55-6d5f-489c-ae94-f4b3d2137bfe",
+      "first-release-date": "2004-09",
+      "length": 45000,
+      "video": false,
+      "relations": [],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "title": "Bach - Bourree (From Violin)",
+      "id": "f7dceb45-d7ca-4023-9bca-bdea83b20c79",
+      "first-release-date": "2000",
+      "length": null,
+      "video": false,
+      "relations": []
+    },
+    {
+      "video": false,
+      "relations": [],
+      "id": "f9afaf4d-0ed1-4357-ac32-6bb421901654",
+      "title": "Angelus",
+      "length": 247693,
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "length": 162000,
+      "first-release-date": "2004-09",
+      "id": "ff67d828-17c7-425a-bf26-6bdddced1d84",
+      "title": "Ballet",
+      "video": false,
+      "relations": [
+        {
+          "attribute-ids": {},
+          "begin": null,
+          "end": null,
+          "target-type": "work",
+          "direction": "forward",
+          "ended": false,
+          "type": "performance",
+          "work": {
+            "type-id": null,
+            "languages": [
+              "zxx"
+            ],
+            "iswcs": [],
+            "disambiguation": "",
+            "type": null,
+            "language": "zxx",
+            "title": "Balletto",
+            "id": "a9265590-8768-470a-b371-57cccca80b4b",
+            "attributes": []
+          },
+          "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+          "source-credit": "",
+          "attributes": [],
+          "attribute-values": {},
+          "target-credit": ""
+        }
+      ]
+    }
+  ],
+  "recording-count": 2072,
+  "recording-offset": 100
+}

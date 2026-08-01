@@ -26,6 +26,7 @@ Para demostrar idempotencia también entre invocaciones separadas de `docker-com
 - `pipeline.py` — orquesta Bronze → Silver → staging+MERGE para un lote, para ambas entidades
 - `notebooks/` — notebook de evidencia, entregable principal
 - `tests/` — pytest; los tests de `storage` necesitan Postgres accesible (se saltan si no lo está)
+- `data/bronze_sample/` — muestra real y versionada de la salida Bronze (16 páginas JSON, 4 timestamps de captura distintos); el directorio completo (`data/bronze/`, regenerado por cada corrida) y `data/gold/` están en `.gitignore` por ser derivables — ver `data/bronze_sample/README.md`
 
 ## Desarrollo local
 

@@ -1,0 +1,1201 @@
+{
+  "work-offset": 0,
+  "works": [
+    {
+      "attributes": [],
+      "id": "01b21dcc-7332-4aa4-a830-89e172c04631",
+      "title": "12 estudios, op. 6: No. 1",
+      "language": null,
+      "type": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "type": null,
+      "attributes": [],
+      "title": "3 Pièces de société, op. 36 no. 1b: Allemande",
+      "id": "053610e2-6074-4ad7-8e17-9eaee66e8884"
+    },
+    {
+      "attributes": [],
+      "id": "08768b60-841b-4536-a23f-f2c030391e42",
+      "title": "12 estudios, op. 29: N.º 23 en sol mayor",
+      "language": "zxx",
+      "type": "Étude",
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b"
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "spa"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "title": "12 Seguidillas: No. 5. Cómo ha de resolverse",
+      "id": "0ad1883b-354e-4c74-aaad-ef43128d29d2",
+      "language": "spa",
+      "type": null
+    },
+    {
+      "attributes": [],
+      "id": "0b755cca-d6dd-42ce-a9e5-11d57ba104bf",
+      "title": "2 Varied Themes and 12 Minuets, op. 11: Varied Theme no. 2",
+      "language": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "0c57918e-40f4-48dc-b90b-511a46c808bc",
+      "title": "\"Les Adieux\", op. 21",
+      "language": null,
+      "type": null
+    },
+    {
+      "type": null,
+      "language": null,
+      "title": "6 Short Pieces, op. 5, no. 3: Minuet in C major",
+      "id": "0e316c2a-b092-40ca-9e8e-8f03b564423b",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "language": null,
+      "type": null,
+      "attributes": [],
+      "id": "1143b1fc-756d-4178-a565-5dc6f50a6adf",
+      "title": "6 Short Pieces, op. 32, no. 1: Andantino in E major"
+    },
+    {
+      "type": null,
+      "language": "zxx",
+      "id": "1429009b-c663-4530-8c26-2a8589d67ecb",
+      "title": "12 estudios, op. 29",
+      "attributes": [],
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "id": "18629219-fc9c-4795-84d5-beb05024a002",
+      "title": "6 Short Pieces, op. 5, no. 4: Allegro",
+      "language": null,
+      "type": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "spa"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "language": "spa",
+      "title": "12 Seguidillas: No. 6. Muchacha, y la vergüenza",
+      "id": "1902c77e-76c9-4ae5-bfd6-9a7b5d063ba1",
+      "attributes": []
+    },
+    {
+      "type": "Étude",
+      "language": "zxx",
+      "id": "1cc893dd-74ac-49db-9c2c-41c22a6dad67",
+      "title": "12 estudios, op. 29: N.º 14 en fa mayor",
+      "attributes": [],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "1eff4cb2-06eb-4184-8c69-63f4a0845553",
+      "title": "6 Pieces, op. 45: No. 3. Theme and Variations",
+      "language": "zxx",
+      "type": null
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "title": "3 Pièces de société, op. 36",
+      "id": "2439711e-54cc-44ac-8b3b-69eaf4214a2d",
+      "attributes": [],
+      "type": null,
+      "language": "zxx"
+    },
+    {
+      "disambiguation": "",
+      "languages": [
+        "spa"
+      ],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "26cfdb65-c4d4-4190-83ed-4c7064628b10",
+      "title": "12 Seguidillas: No. 4. Prepárame la tumba",
+      "language": "spa",
+      "type": null
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "language": null,
+      "type": null,
+      "attributes": [],
+      "title": "12 estudios, op. 6: No. 4",
+      "id": "28b48db3-21d4-42f8-b6d0-c5a4506bcad7"
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "spa"
+      ],
+      "disambiguation": "",
+      "type": null,
+      "language": "spa",
+      "title": "12 Seguidillas: No. 2. De amor en las prisiones",
+      "id": "29901f0d-8f10-4c56-96e6-583132c38917",
+      "attributes": []
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "2d24147f-1801-4e56-924c-9b66dedab967",
+      "title": "2 Varied Themes and 12 Minuets, op. 11: Minuet no. 11",
+      "language": null,
+      "type": null
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "language": null,
+      "type": null,
+      "attributes": [],
+      "title": "2 Varied Themes and 12 Minuets, op. 11: Minuet no. 6 in A major",
+      "id": "305c8cd8-8d76-4a28-b9a6-c385e85d1e46"
+    },
+    {
+      "language": null,
+      "type": null,
+      "attributes": [],
+      "id": "30f98a4a-3bdb-4807-ae9c-2548a2ee459d",
+      "title": "12 estudios, op. 6: No. 8 en do mayor",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": []
+    },
+    {
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "3a32ff28-fa75-4f41-90f9-8b0c862f809d",
+      "title": "6 bagatelles, op. 43 \"Mes Ennuis\": III. Cantabile",
+      "language": null,
+      "type": null
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "attributes": [],
+      "id": "3bb37f22-6f10-44d1-8725-5b51826296f3",
+      "title": "6 bagatelles, op. 43 \"Mes Ennuis\"",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "3d5010dd-8867-48ea-970c-90f5dd080cbb",
+      "title": "3 Pièces de société, op. 36 no. 1a: Tempo di minuetto",
+      "language": "zxx",
+      "type": null
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type": null,
+      "language": null,
+      "id": "3e5f8b67-86d9-4270-9b30-8a2fe5beee4c",
+      "title": "6 bagatelles, op. 43 \"Mes Ennuis\": I. Andante",
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "3e698063-0624-3e2e-b4d6-13887e6434a1",
+      "title": "12 estudios, op. 6: No. 11 en mi menor",
+      "attributes": [],
+      "type": null,
+      "language": null
+    },
+    {
+      "attributes": [],
+      "title": "6 bagatelles, op. 43 \"Mes Ennuis\": IV. Mazurka",
+      "id": "450e71c2-53c4-4a8e-894b-6e6972561f22",
+      "language": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "type": null,
+      "language": "zxx",
+      "id": "49f7d8ad-1769-44da-85ef-ce557bfb922f",
+      "title": "6 Pieces, op. 45: No. 5. Andante",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "4e0b97cc-18cc-43b3-9106-6540612c1807",
+      "title": "\"Le premier pas vers moi\", op. 53",
+      "attributes": [],
+      "type": null,
+      "language": null
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "language": null,
+      "id": "4f6f6487-230d-4e83-a691-25eee023d01b",
+      "title": "12 estudios, op. 6: No. 10 en la mayor",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "title": "12 estudios, op. 6: No. 7",
+      "id": "5ba1fb15-2173-48c5-b3ec-6e6655d0519b",
+      "language": null,
+      "type": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "5ccc7c49-8553-4734-b65c-2252087bd355",
+      "title": "6 Short Pieces, op. 32, no. 5: Andante",
+      "attributes": [],
+      "type": null,
+      "language": null
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "language": null,
+      "id": "5d81c3af-a994-41b5-b17e-68000ea9e50e",
+      "title": "6 Short Pieces, op. 5, no. 6",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type": null,
+      "language": null,
+      "id": "600713a8-3d26-4944-9ea8-4ea055118cbb",
+      "title": "12 estudios, op. 6: No. 3",
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type-id": null,
+      "title": "12 estudios, op. 29: N.º 13 en si mayor",
+      "id": "6037df01-3c85-4164-8d09-a83dfbb96a4a",
+      "attributes": [],
+      "type": null,
+      "language": null
+    },
+    {
+      "disambiguation": "for voice and guitar/piano",
+      "iswcs": [],
+      "languages": [
+        "spa"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "id": "6858b29b-8841-4d11-a0e0-5ebff46d0a8d",
+      "title": "12 Seguidillas",
+      "language": "spa",
+      "type": null
+    },
+    {
+      "attributes": [],
+      "id": "69bfccd8-08a2-4a6b-81fe-d2e0a0ea2e83",
+      "title": "6 Short Pieces, op. 5, no. 5: Andante largo in D major",
+      "language": null,
+      "type": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "69e05a4a-879b-4d8e-85ed-371416e1910f",
+      "title": "6 Airs from \"The Magic Flute\", op. 19: No. 6. Adagio \"Cœur\" \"Grand Isi e grand Osiri\"",
+      "attributes": [],
+      "type": null,
+      "language": "zxx"
+    },
+    {
+      "type": null,
+      "language": null,
+      "id": "6a6d96d5-8dcd-4a94-90f5-ff35672db4ca",
+      "title": "12 estudios, op. 6: No. 6 en la mayor",
+      "attributes": [],
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "spa"
+      ],
+      "disambiguation": "",
+      "type": null,
+      "language": "spa",
+      "id": "702527d8-e5df-4fd3-9c77-31cc565c8a6b",
+      "title": "12 Seguidillas: No. 1. Cesa de atormentarme",
+      "attributes": []
+    },
+    {
+      "language": "spa",
+      "type": null,
+      "attributes": [],
+      "id": "7646bc02-d001-4406-a5e3-f6c9bc15f69b",
+      "title": "12 Seguidillas: No. 3. Acuérdate, bien mío",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "spa"
+      ],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type": null,
+      "language": "zxx",
+      "id": "7a4f6927-5631-4837-b61e-77ec9bff4d9b",
+      "title": "6 Pieces, op. 45",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "id": "7b71b975-d597-4d5c-8198-3308f6ea8409",
+      "title": "2 Varied Themes and 12 Minuets, op. 11: Varied Theme no. 1",
+      "language": null,
+      "type": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null
+    },
+    {
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "8712a3d1-55fa-4f8b-882d-0ebfe78a77bb",
+      "title": "\"Le premier pas vers moi\", op. 53: II. Allegretto",
+      "attributes": [],
+      "type": null,
+      "language": null
+    },
+    {
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "87de1806-16e0-41d3-bcd5-576ab0e81ca8",
+      "title": "2 Varied Themes and 12 Minuets, op. 11: Minuet no. 1",
+      "language": null,
+      "type": null
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type": null,
+      "language": null,
+      "title": "12 estudios, op. 29: N.º 15 en sol mayor",
+      "id": "896bb7f5-9dae-4faf-82f2-810e0d3ce837",
+      "attributes": []
+    },
+    {
+      "language": null,
+      "type": null,
+      "attributes": [],
+      "title": "12 estudios, op. 6: No. 12 en la mayor",
+      "id": "8b1d8588-d3df-4b70-a41d-51ce87f4200b",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": []
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "language": null,
+      "id": "8b4f02d5-1dc6-48b3-810b-923f883d60c4",
+      "title": "6 Short Pieces, op. 32, no. 6: Galop in G",
+      "attributes": []
+    },
+    {
+      "type": null,
+      "language": null,
+      "id": "93a60a72-a651-4fc0-8a04-53cbd96a3140",
+      "title": "6 Short Pieces, op. 5, no. 2: Waltz",
+      "attributes": [],
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "attributes": [],
+      "id": "956fc7b4-64fc-4498-bad6-dfa18c1a1da0",
+      "title": "6 Short Pieces, op. 5",
+      "language": "zxx",
+      "type": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "language": null,
+      "id": "9b80d168-d4b0-493b-8446-324e8d33913a",
+      "title": "6 Short Pieces, op. 32, no. 3: Andante pastorale in D",
+      "attributes": []
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "a0812ab4-7340-4efa-a8b4-7c06656a2ced",
+      "title": "6 Airs from \"The Magic Flute\", op. 19: No. 2. Allegretto \"Fuggite o voi beltá fallace\"",
+      "attributes": [],
+      "type": null,
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "type": null,
+      "attributes": [],
+      "id": "a1564bb0-2160-4b12-b30b-743bf0006a35",
+      "title": "6 Pieces, op. 45: No. 1. Andantino"
+    },
+    {
+      "attributes": [
+        {
+          "type-id": "7526c19d-3be4-3420-b6cc-9fb6e49fa1a9",
+          "value": "B minor",
+          "type": "Key",
+          "value-id": "fa03056f-bb78-3f7b-bd9c-28e441c42ecc"
+        }
+      ],
+      "id": "a28f0bf1-e2d5-4d38-b7da-fb2f3c9d8748",
+      "title": "12 estudios, op. 29: N.º 5 en si menor",
+      "language": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "language": null,
+      "type": null,
+      "attributes": [],
+      "id": "a3b768af-8fc8-43b1-89d7-d23cdef7257a",
+      "title": "6 bagatelles, op. 43 \"Mes Ennuis\": V. Andante",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": []
+    },
+    {
+      "id": "a4d5c96c-8682-4e85-9179-d9082c2384fc",
+      "title": "6 divertissements, op. 8",
+      "attributes": [],
+      "type": null,
+      "language": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "attributes": [],
+      "id": "a5344fa4-8356-49cd-9aab-95750db8cfa4",
+      "title": "6 Short Pieces, op. 5, no. 1: Minuet",
+      "language": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "a5f69298-f320-4555-bfe8-66a04d7eb043",
+      "title": "12 estudios, op. 6: No. 5",
+      "language": null,
+      "type": null
+    },
+    {
+      "attributes": [],
+      "id": "a6321e1c-c6a9-47f1-ad9e-1dbf38b9388d",
+      "title": "6 Airs from \"The Magic Flute\", op. 19: No. 1. Marche religieuse",
+      "language": "zxx",
+      "type": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "a7a7134d-184e-4eea-b646-1cb99384c12a",
+      "title": "12 estudios, op. 29: N.º 24 en fa mayor",
+      "language": null,
+      "type": null
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "language": "zxx",
+      "type": null,
+      "attributes": [],
+      "title": "6 Airs from \"The Magic Flute\", op. 19: No. 3. Andantino \"Gìu fan\"",
+      "id": "a9c19c93-86dc-4a90-9eb2-4ea6fc6f31f5"
+    },
+    {
+      "language": null,
+      "type": null,
+      "attributes": [],
+      "id": "aa0614ca-99d3-4af9-8596-e86ce9785679",
+      "title": "12 estudios, op. 6: No. 2 en la mayor",
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": []
+    },
+    {
+      "id": "ab364550-688f-45c0-884e-e512cf4adec9",
+      "title": "6 Short Pieces, op. 32, no. 2: Waltz in E",
+      "attributes": [],
+      "type": null,
+      "language": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": "Étude",
+      "language": "zxx",
+      "title": "12 estudios, op. 29: N.º 16 en la menor",
+      "id": "affb08d3-9dd9-43c3-8f1e-c3c81c0e0aad",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [
+        "spa"
+      ],
+      "iswcs": [],
+      "language": "spa",
+      "type": null,
+      "attributes": [],
+      "title": "12 Seguidillas: No. 8. Los Canónigos, madre",
+      "id": "b1c73c42-17fc-471b-b2d9-2fef7ee89cb6"
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "language": null,
+      "id": "b2b1f99a-3042-44b5-baff-bd9308939f28",
+      "title": "12 estudios, op. 29: N.º 19 en si menor",
+      "attributes": []
+    },
+    {
+      "attributes": [],
+      "id": "b965ff41-3835-483c-977c-1186e4246bf8",
+      "title": "6 Airs from \"The Magic Flute\", op. 19: No. 4. Andante \"O dolce harmonia\"",
+      "language": "zxx",
+      "type": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "language": null,
+      "type": null,
+      "attributes": [],
+      "title": "2 Varied Themes and 12 Minuets, op. 11: Minuet no. 8",
+      "id": "b9e4c061-2cb1-45de-b0f2-020221d5ccb8"
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "attributes": [],
+      "title": "12 estudios, op. 29: N.º 22 en mi bemol mayor",
+      "id": "baacdc6b-e876-4320-971d-ea6b5e4871b7",
+      "language": "zxx",
+      "type": "Étude"
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type": null,
+      "language": "zxx",
+      "id": "bf7703b2-d464-4201-b0be-ae5a2b146021",
+      "title": "6 Short Pieces, op. 32",
+      "attributes": []
+    },
+    {
+      "id": "bf951a18-3990-4eec-a983-0fda67e9e406",
+      "title": "2 Varied Themes and 12 Minuets, op. 11: Minuet no. 9",
+      "attributes": [],
+      "type": null,
+      "language": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "c3610c2d-87e5-4e7d-891c-bf1c8f64bedd",
+      "title": "2 Varied Themes and 12 Minuets, op. 11: Minuet no. 5",
+      "attributes": [],
+      "type": null,
+      "language": null
+    },
+    {
+      "type-id": null,
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "language": "zxx",
+      "id": "c6343a89-bb13-4657-8f7f-5df03382c020",
+      "title": "3 Pièces de société, op. 36 no. 3b: Allegretto (Chasse)",
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "c68417b9-fd21-4c80-8a8e-254f8e6e6e35",
+      "title": "6 Airs from \"The Magic Flute\", op. 19",
+      "attributes": [],
+      "type": null,
+      "language": "zxx"
+    },
+    {
+      "attributes": [],
+      "id": "c87de315-fc60-4dbc-82b2-f3c7949e029f",
+      "title": "12 Seguidillas: No. 7. Si dices que mis ojos",
+      "language": "spa",
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "spa"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "language": null,
+      "type": null,
+      "attributes": [],
+      "id": "cd863df0-9906-4627-8814-2cc41fa896bb",
+      "title": "\"Le premier pas vers moi\", op. 53: I. Andantino",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": []
+    },
+    {
+      "type": null,
+      "language": null,
+      "title": "6 bagatelles, op. 43 \"Mes Ennuis\": VI. Valse",
+      "id": "cf4279eb-db78-4a3a-b62d-3e2088c46bc3",
+      "attributes": [],
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": ""
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "cfb02a85-168c-415a-a54c-f4e821c31ad0",
+      "title": "12 estudios, op. 6",
+      "attributes": [],
+      "type": null,
+      "language": "zxx"
+    },
+    {
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type": null,
+      "language": null,
+      "title": "2 Varied Themes and 12 Minuets, op. 11: Minuet no. 12",
+      "id": "d0d1c747-44a3-41d1-a97f-955a58acb9cd",
+      "attributes": []
+    },
+    {
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "d946ab0d-1329-4bc2-82e3-940441620ac7",
+      "title": "2 Varied Themes and 12 Minuets, op. 11: Minuet no. 4",
+      "attributes": [],
+      "type": null,
+      "language": null
+    },
+    {
+      "language": "zxx",
+      "type": "Étude",
+      "attributes": [],
+      "id": "dcc44ad8-3742-4a46-9068-7a8b2111ac09",
+      "title": "12 estudios, op. 29: N.º 20 en re mayor",
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": []
+    },
+    {
+      "attributes": [],
+      "id": "dcf0bbcc-53e4-373e-bb2b-d86e481cb7ba",
+      "title": "3 Pièces de société, op. 36 no. 2b: Minueto",
+      "language": "zxx",
+      "type": null,
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "spa"
+      ],
+      "disambiguation": "",
+      "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+      "id": "e1d79820-31e9-4864-b571-d9cdd44d7254",
+      "title": "¿Adónde vas, Fernando incauto?",
+      "attributes": [],
+      "type": "Song",
+      "language": "spa"
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "e250fa7e-1f7f-435d-a2ee-2db38275e1ca",
+      "title": "12 estudios, op. 29: N.º 17 en do mayor",
+      "language": null,
+      "type": null
+    },
+    {
+      "attributes": [],
+      "id": "e28841f6-1db3-499a-b724-1f372e7ee3b3",
+      "title": "3 Pièces de société, op. 36 no. 2a: Lento cantabile",
+      "language": "zxx",
+      "type": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "type-id": null
+    },
+    {
+      "type": null,
+      "language": null,
+      "id": "e40f588a-49e8-4b71-8f0d-e54d9298cb40",
+      "title": "6 Short Pieces, op. 32, no. 4: Mazurka in D",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "spa"
+      ],
+      "type-id": null,
+      "attributes": [],
+      "title": "12 Seguidillas: No. 9. El que quisiera amando",
+      "id": "e5195133-77e4-4160-91d1-60af39657a7a",
+      "language": "spa",
+      "type": null
+    },
+    {
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "e72c2411-d86b-448f-bcea-1168819434ae",
+      "title": "6 Pieces, op. 45: No. 2. Allegretto",
+      "attributes": [],
+      "type": null,
+      "language": "zxx"
+    },
+    {
+      "attributes": [],
+      "id": "e82959ce-112b-4f86-807a-400d8c87e35e",
+      "title": "6 bagatelles, op. 43 \"Mes Ennuis\": II. Allegretto",
+      "language": null,
+      "type": null,
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null
+    },
+    {
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "e9263665-644a-4ed3-8be0-284a3f68c38e",
+      "title": "2 Varied Themes and 12 Minuets, op. 11: Minuet no. 7 in A minor",
+      "attributes": [],
+      "type": null,
+      "language": null
+    },
+    {
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "edb54db9-8c8c-4493-a9d0-9b2a6670230e",
+      "title": "2 Varied Themes and 12 Minuets, op. 11: Minuet no. 3",
+      "language": null,
+      "type": null
+    },
+    {
+      "language": "zxx",
+      "type": null,
+      "attributes": [],
+      "title": "6 Airs from \"The Magic Flute\", op. 19: No. 5. Andantino: \"Se potesse un suono\"",
+      "id": "ef0a4f56-4689-4447-b1ee-b5422313650b",
+      "type-id": null,
+      "disambiguation": "",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ]
+    },
+    {
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "title": "12 estudios, op. 6: No. 9 en re menor",
+      "id": "f06cf2b5-3f7c-4023-85ab-e3276376550a",
+      "language": null,
+      "type": null
+    },
+    {
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "type-id": null,
+      "attributes": [],
+      "id": "f3328595-dafa-4af3-8b04-8b7ec796ad23",
+      "title": "2 Varied Themes and 12 Minuets, op. 11: Minuet no. 10 in E",
+      "language": null,
+      "type": null
+    },
+    {
+      "type-id": null,
+      "languages": [],
+      "iswcs": [],
+      "disambiguation": "",
+      "type": null,
+      "language": null,
+      "id": "f3e7c4a3-7718-4941-91a7-b631202fdf46",
+      "title": "2 Varied Themes and 12 Minuets, op. 11: Minuet no. 2",
+      "attributes": []
+    },
+    {
+      "type-id": null,
+      "disambiguation": "",
+      "languages": [],
+      "iswcs": [],
+      "language": null,
+      "type": null,
+      "attributes": [],
+      "id": "f556d2ed-2ebd-4e2e-9203-670406437c23",
+      "title": "2 Varied Themes and 12 Minuets, op. 11"
+    },
+    {
+      "type": null,
+      "language": "zxx",
+      "id": "f74b095a-afea-4912-9a65-9e83d179c6df",
+      "title": "6 Pieces, op. 45: No. 6. Valse",
+      "attributes": [],
+      "type-id": null,
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "disambiguation": "",
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "language": "zxx",
+      "type": "Étude",
+      "attributes": [],
+      "id": "faa45e91-017a-4907-b17f-d8d6e05ae163",
+      "title": "12 estudios, op. 29: N.º 21 en re mayor"
+    },
+    {
+      "type": "Étude",
+      "language": "zxx",
+      "id": "fb9c5f78-e9e1-4c2a-bde9-65cbf1c26a94",
+      "title": "12 estudios, op. 29: N.º 18 en mi menor",
+      "attributes": [],
+      "type-id": "01846fb2-42a6-332f-8bd0-2e6d80b4df7b",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": ""
+    },
+    {
+      "id": "fcc5dd4f-9cab-455c-a729-adac7cec6bca",
+      "title": "3 Pièces de société, op. 36 no. 3a: Andantino",
+      "attributes": [],
+      "type": null,
+      "language": "zxx",
+      "iswcs": [],
+      "languages": [
+        "zxx"
+      ],
+      "disambiguation": "",
+      "type-id": null
+    },
+    {
+      "languages": [
+        "zxx"
+      ],
+      "iswcs": [],
+      "disambiguation": "",
+      "type-id": null,
+      "id": "fdd8495f-0e32-441f-b401-74ff77cd3e2c",
+      "title": "6 Pieces, op. 45: No. 4. Valse",
+      "attributes": [],
+      "type": null,
+      "language": "zxx"
+    }
+  ],
+  "work-count": 475
+}
