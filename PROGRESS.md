@@ -38,6 +38,18 @@ Ver `PRD.md` para el diseño completo. Este archivo trackea el avance real contr
 6. `UniqueViolation` en el MERGE — una misma obra apareció bajo dos compositores del roster (arreglo/co-atribución), duplicando su `natural_key` en staging dentro de la misma corrida. Se agregó deduplicación antes de stagear.
 7. **El más importante**: el criterio de idempotencia mismo fallaba al reprocesar. Causa: se usaba el endpoint de *search* de MusicBrainz (ranking por relevancia, orden no garantizado estable entre requests) para paginar works/recordings — el corte en `max_records` podía incluir un conjunto distinto de registros entre corridas. Fix: cambiar a los endpoints de *browse* (relación directa, sin ranking) — verificado en vivo que dan orden idéntico en llamadas repetidas.
 
+## Auditoría de seguridad (2026-08-01)
+
+Ver `docs/SECURITY-AUDIT-2026-08-01.md` — adaptada al stack real (sin FastAPI/React/JWT).
+Veredicto: **Security Clearance**, sin hallazgos HIGH pendientes.
+
+- Hallazgo HIGH detectado y remediado durante la sesión: email personal hardcodeado en el
+  `User-Agent` de `bronze/musicbrainz_client.py` (ahora vía env var `MB_CONTACT`). Se
+  reescribió el historial de git local y se forzó el push a `origin/main` (repo público
+  `ClassicalGuitarWorks`) para que el email no quede recuperable en el historial.
+- 1 MEDIUM (contenedor corre como root) y 5 LOW documentados con remediación sugerida,
+  ninguno bloqueante.
+
 ## Bloqueos
 
 Ninguno. Implementación completa.
