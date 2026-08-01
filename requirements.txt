@@ -1,0 +1,12 @@
+requests>=2.32
+python-dotenv>=1.0
+pydantic>=2.7
+sentence-transformers>=3.0
+faiss-cpu>=1.9
+psycopg[binary]>=3.2
+pandas>=2.2
+numpy>=1.26
+nbconvert>=7.16
+ipykernel>=6.29
+pytest>=8.0
+pytest-cov>=5.0
