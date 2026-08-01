@@ -1,0 +1,43 @@
+# Progress
+
+Ver `PRD.md` para el diseño completo. Este archivo trackea el avance real contra la Secuencia de implementación (PRD.md §17).
+
+## Checklist (PRD.md §17) — COMPLETO
+
+- [x] 0. PRD.md + PROGRESS.md + CLAUDE.md
+- [x] 1. Migración/limpieza (eliminar código Wikipedia) + `sql/schema.sql` nuevo
+- [x] 2. `contracts/work_schemas.py` + `contracts/recording_schemas.py` + tests
+- [x] 3. `bronze/musicbrainz_client.py` + tests + verificación en vivo del roster completo (24/24 resueltos)
+- [x] 4. `storage/repository.py` extendido + bump a `postgres:17-alpine`
+- [x] 5. `pipeline.py` reescrito
+- [x] 6. `indexing/vector_index.py` extendido (`SemanticIndex`, campo `kind`)
+- [x] 7. `notebooks/pipeline_guitarra_clasica.ipynb` reescrito
+- [x] 8. Verificación end-to-end completa en Docker con roster real — **PASA**
+
+## Estado actual
+
+**2026-08-01 — IMPLEMENTACIÓN COMPLETA Y VERIFICADA.** `docker compose run --rm pipeline` corre limpio (exit 0) con el roster completo de 24 artistas. Evidencia real en `notebooks/executed_pipeline_guitarra_clasica.ipynb`:
+
+| Criterio | Evidencia real |
+|---|---|
+| Bronze | 43 archivos (25 works + 18 recordings), timestamp en el nombre, contenido crudo sin transformar |
+| Contrato | 0 rechazos esta corrida (datos de MusicBrainz son estructurados/limpios — el contrato es una red de seguridad estructural, no el foco de la demo con esta fuente) |
+| Idempotencia | 3,439 `filas_nuevas` → 0 al reprocesar el mismo lote (works 1643→0, recordings 1796→0) |
+| Duplicados | 0 duplicados sobre 1,643 works + 1,796 recordings = 3,439 filas curadas |
+| Gold | índice FAISS unificado con 3,439 vectores reales; "Recuerdos de la Alhambra" devuelve tanto la grabación de Segovia como la obra de Tárrega en la misma tabla — prueba real de búsqueda cruzada texto/estructurado |
+
+38/38 tests locales pasando.
+
+### Bugs reales encontrados y corregidos durante la implementación (todos invisibles en tests con mocks — solo aparecieron corriendo a escala real contra la API real)
+
+1. `resolve_artist_mbid("John Williams")` devolvía al compositor de cine en vez del guitarrista — el score de MusicBrainz es puramente textual. Fix: preferir `disambiguation` con "guitar" SOLO entre candidatos que ya compiten por score alto.
+2. Ese fix inicial rompía "Agustín Barrios Mangoré" (un candidato de score bajo ganaba solo por mencionar "guitarist" en su bio). Fix definitivo: el hint nunca hace ganar a un candidato de score claramente menor.
+3. `fetch_all_works` usaba la clave `"work-count"` contra el endpoint de *search*, que en realidad usa `"count"` — la paginación se frenaba siempre en la primera página. El test mockeado tenía el mismo error y no lo detectó.
+4. "Works no necesita tope" era incorrecto — Fernando Sor tiene 475 works reales. Se agregó `MAX_WORKS_PER_ARTIST`.
+5. `ReadTimeout` real de MusicBrainz corriendo el roster completo (decenas de requests, varios minutos) — se agregó retry con backoff ante timeout/conexión, no solo ante 503.
+6. `UniqueViolation` en el MERGE — una misma obra apareció bajo dos compositores del roster (arreglo/co-atribución), duplicando su `natural_key` en staging dentro de la misma corrida. Se agregó deduplicación antes de stagear.
+7. **El más importante**: el criterio de idempotencia mismo fallaba al reprocesar. Causa: se usaba el endpoint de *search* de MusicBrainz (ranking por relevancia, orden no garantizado estable entre requests) para paginar works/recordings — el corte en `max_records` podía incluir un conjunto distinto de registros entre corridas. Fix: cambiar a los endpoints de *browse* (relación directa, sin ranking) — verificado en vivo que dan orden idéntico en llamadas repetidas.
+
+## Bloqueos
+
+Ninguno. Implementación completa.
